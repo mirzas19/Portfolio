@@ -52,24 +52,20 @@
   </style>
 </head>
 <body>
-  <!-- Sticky Top Navigation -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-[#111111]/90 border-b border-[#f5f2eb]/10">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
-      <a <header ...>
-  <div ...>
-    <!-- DELETE THIS <a> BLOCK -->
-    <a href="#overview" class="flex items-center gap-3 shrink-0">
-      <span class="w-9 h-9 rounded-lg ...">MS</span>
-      <span class="leading-tight">
-        <span class="block text-sm font-semibold ...">Mirza Sultan Moinuddin</span>
-        <span class="block text-[11px] ...">mirzasultan.com</span>
-      </span>
-    </a>
-
-    <nav ...>...</nav>
-    <a href="#contact" ...>Contact Me</a>
-  </div>
-</header>
+  <!-- Sticky Top Navigation (Photo on left, single row on mobile & desktop) -->
+  <header style="position: sticky; top: 0; z-index: 50; background: rgba(17, 17, 17, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(245, 242, 235, 0.1);">
+    <div style="max-width: 1152px; margin: 0 auto; padding: 0 16px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+      <a href="#overview" style="display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 1;">
+        <img
+          src="./My%20Photo.jpg"
+          alt="Mirza Sultan Moinuddin"
+          style="width: 38px; height: 38px; border-radius: 9999px; object-fit: cover; object-position: top; border: 2px solid #c8a96a; flex-shrink: 0;"
+        />
+        <span style="min-width: 0; line-height: 1.15;">
+          <span style="display: block; font-size: 14px; font-weight: 600; color: #f5f2eb; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Mirza Sultan Moinuddin</span>
+          <span style="display: block; font-size: 11px; color: #b5aea4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">mirzasultan.com</span>
+        </span>
+      </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm text-[#d6d0c7]">
         <a href="#overview" class="hover:text-[#e0c892] transition">Overview</a>
@@ -79,21 +75,21 @@
         <a href="#credentials" class="hover:text-[#e0c892] transition">Credentials</a>
       </nav>
 
-      <a href="#contact" class="gold-btn text-sm font-semibold px-4 py-2 rounded-lg transition shrink-0">
+      <a href="#contact" style="background: #c8a96a; color: #111111; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; text-decoration: none; white-space: nowrap; flex-shrink: 0;">
         Contact Me
       </a>
     </div>
   </header>
 
-  <!-- Hero Section (2-Column: Text Left, Circular Gold-Framed Photo Right) -->
+  <!-- Hero Section -->
   <section id="overview" class="hero-glow border-b border-[#f5f2eb]/10">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 lg:py-20">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <!-- Left Column -->
         <div class="lg:col-span-7 space-y-5">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#c8a96a]/10 text-[#e0c892] border border-[#c8a96a]/35">
-            <span class="w-2 h-2 rounded-full bg-[#e0c892]"></span>
-            Executive Delivery Dossier &bull; Available for Senior PM / PMO Leadership
+          <div class="inline-flex items-start sm:items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#c8a96a]/10 text-[#e0c892] border border-[#c8a96a]/35">
+            <span class="w-2 h-2 rounded-full bg-[#e0c892] shrink-0 mt-1 sm:mt-0"></span>
+            <span>Executive Delivery Dossier &bull; Available for Senior PM / PMO Leadership</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#f5f2eb]">
@@ -105,7 +101,7 @@
             <span class="text-[#e0c892]">AI, Cloud &amp; Enterprise Transformation</span>
           </p>
 
-          <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-[#c7c0b6]">
+          <div class="flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-[#c7c0b6]">
             <span>Dubai, UAE</span>
             <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="hover:text-[#e0c892] transition">
               mirzasultanmoinuddin@hotmail.com
@@ -126,8 +122,8 @@
               View Case Studies
             </a>
             <a
-              href="./Sultan Moinuddin Updated Resume.pdf"
-              download="Mirza-Sultan-Moinuddin-Resume.pdf"
+              href="./Sultan%20Moinuddin%20Updated%20Resume.pdf"
+              download="Sultan Moinuddin Updated Resume.pdf"
               class="px-5 py-3 rounded-lg text-sm font-semibold text-[#e0c892] border border-[#c8a96a]/50 bg-[#c8a96a]/10 hover:bg-[#c8a96a]/20 transition"
             >
               Download Resume
@@ -135,12 +131,12 @@
           </div>
         </div>
 
-        <!-- Right Column: Circular Photo Frame -->
-        <div class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full p-1.5 bg-gradient-to-br from-[#e0c892] via-[#c8a96a]/70 to-[#594726] shadow-[0_24px_60px_rgba(0,0,0,0.75)]">
+        <!-- Right Column: Big Circular Photo Frame (DESKTOP ONLY - hidden on mobile) -->
+        <div class="hidden lg:flex lg:col-span-5 justify-end">
+          <div class="relative w-80 h-80 rounded-full p-1.5 bg-gradient-to-br from-[#e0c892] via-[#c8a96a]/70 to-[#594726] shadow-[0_24px_60px_rgba(0,0,0,0.75)]">
             <div class="w-full h-full rounded-full overflow-hidden bg-[#1c1b19]">
               <img
-                src="./My Photo.jpg"
+                src="./My%20Photo.jpg"
                 alt="Mirza Sultan Moinuddin"
                 class="w-full h-full object-cover object-top"
               />
@@ -282,7 +278,7 @@
           <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="block gold-btn text-center font-semibold py-3 rounded-lg transition">
             Email mirzasultanmoinuddin@hotmail.com
           </a>
-          <a href="./Sultan Moinuddin Updated Resume.pdf" download="Mirza-Sultan-Moinuddin-Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#f5f2eb]/20 text-[#f5f2eb] hover:border-[#c8a96a]/60 transition">
+          <a href="./Sultan%20Moinuddin%20Updated%20Resume.pdf" download="Sultan Moinuddin Updated Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#f5f2eb]/20 text-[#f5f2eb] hover:border-[#c8a96a]/60 transition">
             Download Resume (PDF)
           </a>
         </div>
