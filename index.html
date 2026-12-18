@@ -1,934 +1,425 @@
 <!DOCTYPE html>
-  <img
-  src="./C4E41FF7-1254-495F-9ED3-308453F8EEDD.png"
-  alt="Mirza Sultan Moinuddin"
-  style="width: 260px; height: 260px; object-fit: cover; object-position: top; border-radius: 16px; border: 2px solid #D4AF37;"
-/>
-
-/>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mirza Sultan Moinuddin | Senior IT Project Manager & PMO Leader</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Chart.js CDN for interactive budget charts -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        navy: '#0f172a',
-                        slatebg: '#f8fafc',
-                        brandblue: '#2563eb',
-                        brandemerald: '#10b981',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Custom subtle scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #94a3b8;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #64748b;
-        }
-        .tab-active {
-            background-color: #0f172a;
-            color: #ffffff;
-            border-color: #0f172a;
-        }
-        .tab-inactive {
-            background-color: #ffffff;
-            color: #475569;
-            border-color: #e2e8f0;
-        }
-        .tab-inactive:hover {
-            background-color: #f1f5f9;
-            color: #0f172a;
-        }
-        /* Smooth accordion transition */
-        .accordion-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.35s ease-out, opacity 0.3s ease;
-            opacity: 0;
-        }
-        .accordion-content.open {
-            max-height: 600px;
-            opacity: 1;
-        }
-        .toast-enter {
-            transform: translateY(100%);
-            opacity: 0;
-        }
-        .toast-show {
-            transform: translateY(0);
-            opacity: 1;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirza Sultan Moinuddin | Senior IT Project Manager &amp; PMO Leader</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg-main: #111111;
+      --bg-elevated: #181818;
+      --bg-card: #1c1b19;
+      --border-subtle: rgba(245, 242, 235, 0.12);
+      --gold: #c8a96a;
+      --gold-light: #e0c892;
+      --text-main: #f5f2eb;
+      --text-muted: #b5aea4;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(circle at 82% 42%, rgba(200, 169, 106, 0.12), transparent 36%),
+        radial-gradient(circle at 18% 15%, rgba(245, 242, 235, 0.05), transparent 40%),
+        linear-gradient(180deg, #161513 0%, #111111 100%);
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #111111;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.06);
+    }
+
+    .surface-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: rgba(200, 169, 106, 0.16);
+      border-color: rgba(200, 169, 106, 0.7);
+      color: var(--gold-light);
+    }
+  </style>
 </head>
-<body class="bg-slatebg text-slate-800 antialiased selection:bg-brandblue selection:text-white">
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-[#111111]/90 border-b border-[#f5f2eb]/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#overview" class="flex items-center gap-3 shrink-0">
+        <span class="w-9 h-9 rounded-lg gold-btn font-bold text-sm flex items-center justify-center">MS</span>
+        <span class="leading-tight">
+          <span class="block text-sm font-semibold text-[#f5f2eb]">Mirza Sultan Moinuddin</span>
+          <span class="block text-[11px] text-[#b5aea4]">mirzasultan.com</span>
+        </span>
+      </a>
 
-    <!-- Sticky Navigation Bar -->
-    <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur-md border-b border-slate-800 text-white shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <!-- Brand / Logo -->
-                <a href="#overview" class="flex items-center gap-2.5 group">
-                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-brandblue to-brandemerald flex items-center justify-center font-bold text-white shadow-md">
-                        MS
-                    </div>
-                    <div class="leading-tight">
-                        <span class="block text-sm font-bold tracking-tight group-hover:text-brandemerald transition-colors">Mirza Sultan Moinuddin</span>
-                        <span class="block text-[11px] text-slate-400">mirzasultan.com</span>
-                    </div>
-                </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-[#d6d0c7]">
+        <a href="#overview" class="hover:text-[#e0c892] transition">Overview</a>
+        <a href="#case-studies" class="hover:text-[#e0c892] transition">Case Studies</a>
+        <a href="#budget" class="hover:text-[#e0c892] transition">Budget &amp; Governance</a>
+        <a href="#pmo-stack" class="hover:text-[#e0c892] transition">PMO Stack</a>
+        <a href="#credentials" class="hover:text-[#e0c892] transition">Credentials</a>
+      </nav>
 
-                <!-- Desktop Navigation -->
-                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium">
-                    <a href="#overview" class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/70 transition">Overview</a>
-                    <a href="#case-studies" class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/70 transition">Case Studies</a>
-                    <a href="#budget" class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/70 transition">Budget &amp; Governance</a>
-                    <a href="#pmo-stack" class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/70 transition">PMO Stack</a>
-                    <a href="#credentials" class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800/70 transition">Credentials</a>
-                    <a href="#contact" class="ml-2 px-4 py-2 rounded-lg bg-brandemerald text-navy font-semibold hover:bg-emerald-400 transition shadow-sm">Contact</a>
-                </nav>
+      <a href="#contact" class="gold-btn text-sm font-semibold px-4 py-2 rounded-lg transition shrink-0">
+        Contact Me
+      </a>
+    </div>
+  </header>
 
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
-                </button>
-            </div>
+  <!-- Hero Section (2-Column: Text Left, Circular Gold-Framed Photo Right) -->
+  <section id="overview" class="hero-glow border-b border-[#f5f2eb]/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Column -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#c8a96a]/10 text-[#e0c892] border border-[#c8a96a]/35">
+            <span class="w-2 h-2 rounded-full bg-[#e0c892]"></span>
+            Executive Delivery Dossier &bull; Available for Senior PM / PMO Leadership
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#f5f2eb]">
+            Mirza Sultan Moinuddin
+          </h1>
+
+          <p class="text-lg sm:text-xl font-medium text-[#e5e0d7]">
+            Senior IT Project Manager | PMO Leader |
+            <span class="text-[#e0c892]">AI, Cloud &amp; Enterprise Transformation</span>
+          </p>
+
+          <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm text-[#c7c0b6]">
+            <span>Dubai, UAE</span>
+            <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="hover:text-[#e0c892] transition">
+              mirzasultanmoinuddin@hotmail.com
+            </a>
+            <a href="tel:+971569117630" class="hover:text-[#e0c892] transition">
+              +971 56 911 7630
+            </a>
+          </div>
+
+          <p class="text-[#d6d0c7] leading-relaxed max-w-2xl">
+            Senior IT Project Manager and PMO professional with 10+ years of experience delivering enterprise IT projects,
+            software development initiatives, AI and cloud transformation, and technology-driven business solutions across
+            Banking, Financial Services, Telecommunications, and Enterprise domains.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#case-studies" class="gold-btn font-semibold px-5 py-3 rounded-lg text-sm transition">
+              View Case Studies
+            </a>
+            <a
+              href="./MirzaSM%20PM.pdf"
+              download="Mirza-Sultan-Moinuddin-Resume.pdf"
+              class="px-5 py-3 rounded-lg text-sm font-semibold text-[#e0c892] border border-[#c8a96a]/50 bg-[#c8a96a]/10 hover:bg-[#c8a96a]/20 transition"
+            >
+              Download Resume
+            </a>
+          </div>
         </div>
 
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-slate-800 px-4 pt-2 pb-4 space-y-1 text-sm">
-            <a href="#overview" class="block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800">Overview</a>
-            <a href="#case-studies" class="block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800">Case Studies</a>
-            <a href="#budget" class="block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800">Budget &amp; Governance</a>
-            <a href="#pmo-stack" class="block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800">PMO Stack</a>
-            <a href="#credentials" class="block px-3 py-2.5 rounded-md text-slate-200 hover:bg-slate-800">Credentials</a>
-            <a href="#contact" class="block px-3 py-2.5 rounded-md bg-brandemerald text-navy font-semibold text-center mt-2">Contact</a>
+        <!-- Right Column: Circular Photo Frame -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full p-1.5 bg-gradient-to-br from-[#e0c892] via-[#c8a96a]/70 to-[#594726] shadow-[0_24px_60px_rgba(0,0,0,0.75)]">
+            <div class="w-full h-full rounded-full overflow-hidden bg-[#1c1b19]">
+              <img
+                src="./C4E41FF7-1254-495F-9ED3-308453F8EEDD.png"
+                alt="Mirza Sultan Moinuddin"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+          </div>
         </div>
-    </header>
+      </div>
 
-    <!-- 1. EXECUTIVE HERO SECTION -->
-    <section id="overview" class="bg-navy text-white relative overflow-hidden">
-        <!-- Subtle decorative background grid -->
-        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#64748b 1px, transparent 1px); background-size: 28px 28px;"></div>
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brandblue/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brandemerald/15 rounded-full blur-3xl pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
-            <div class="max-w-4xl">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/80 border border-slate-700 text-xs font-medium text-brandemerald mb-6">
-                    <span class="w-2 h-2 rounded-full bg-brandemerald animate-pulse"></span>
-                    Executive Delivery Dossier &bull; Available for Senior PM / PMO Leadership
-                </div>
-
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
-                    Mirza Sultan Moinuddin
-                </h1>
-                <p class="mt-3 text-lg sm:text-xl font-medium text-brandblue">
-                    Senior IT Project Manager <span class="text-slate-500 mx-1">|</span> PMO Leader <span class="text-slate-500 mx-1">|</span> AI, Cloud &amp; Enterprise Transformation
-                </p>
-
-                <!-- Location & Contact Line -->
-                <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-300">
-                    <span class="inline-flex items-center gap-1.5">
-                        <svg class="w-4 h-4 text-brandemerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                        Dubai, UAE
-                    </span>
-                    <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="inline-flex items-center gap-1.5 hover:text-white transition">
-                        <svg class="w-4 h-4 text-brandemerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        mirzasultanmoinuddin@hotmail.com
-                    </a>
-                    <span class="inline-flex items-center gap-1.5">
-                        <svg class="w-4 h-4 text-brandemerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                        +971 56 911 7630
-                    </span>
-                </div>
-
-                <!-- Executive Summary -->
-                <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-                    Senior IT Project Manager and PMO professional with <strong>10+ years of experience</strong> delivering enterprise IT projects, AI and cloud transformation, and technology-driven business solutions across Banking, Financial Services, Telecommunications, and Enterprise domains.
-                </p>
-
-                <!-- CTAs -->
-                <div class="mt-8 flex flex-wrap gap-4">
-                    <a href="#case-studies" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-brandblue text-white font-semibold hover:bg-blue-500 transition shadow-lg shadow-blue-900/30">
-                        View Case Studies
-                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                    </a>
-                    <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white font-semibold hover:bg-slate-700 transition">
-                        Contact Me
-                    </a>
-                </div>
-            </div>
-
-            <!-- 4 KPI Highlight Cards -->
-            <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-xl p-5 hover:border-brandemerald/60 transition">
-                    <div class="text-3xl font-extrabold text-brandemerald">~$30M</div>
-                    <div class="mt-1 text-sm font-semibold text-white">Enterprise Portfolio Governed</div>
-                    <div class="mt-1 text-xs text-slate-400">Discover Financial Services</div>
-                </div>
-                <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-xl p-5 hover:border-brandblue/60 transition">
-                    <div class="text-3xl font-extrabold text-white">~90%</div>
-                    <div class="mt-1 text-sm font-semibold text-white">On-Time Milestone Delivery</div>
-                    <div class="mt-1 text-xs text-slate-400">Structured governance &amp; RAID</div>
-                </div>
-                <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-xl p-5 hover:border-brandblue/60 transition">
-                    <div class="text-3xl font-extrabold text-brandblue">4 Workstreams</div>
-                    <div class="mt-1 text-sm font-semibold text-white">Concurrent Initiatives</div>
-                    <div class="mt-1 text-xs text-slate-400">AI, Cloud, Data &amp; Compliance</div>
-                </div>
-                <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-xl p-5 hover:border-brandemerald/60 transition">
-                    <div class="text-3xl font-extrabold text-brandemerald">~30%</div>
-                    <div class="mt-1 text-sm font-semibold text-white">PMO Reporting Efficiency</div>
-                    <div class="mt-1 text-xs text-slate-400">Standardized &amp; AI-accelerated</div>
-                </div>
-            </div>
+      <!-- KPI Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+        <div class="surface-card rounded-xl p-5">
+          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~$30M</div>
+          <div class="text-sm font-medium text-[#f5f2eb] mt-1">Enterprise Portfolio Governed</div>
+          <div class="text-xs text-[#b5aea4] mt-0.5">Discover Financial Services</div>
         </div>
-    </section>
-
-    <!-- 2. FLAGSHIP CASE STUDIES SECTION -->
-    <section id="case-studies" class="py-16 sm:py-20 bg-slatebg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-brandblue">Portfolio Track Record</span>
-                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Flagship Case Studies</h2>
-                <p class="mt-3 text-slate-600">Select an enterprise client below to inspect delivery scope, technical environment, stakeholder complexity, and governance outcomes.</p>
-            </div>
-
-            <!-- Interactive Tab Controls -->
-            <div class="flex flex-wrap gap-3 mb-8" role="tablist" aria-label="Client Case Studies">
-                <button data-tab="discover" class="case-tab tab-active px-5 py-3 rounded-xl border text-sm font-semibold transition flex items-center gap-2 shadow-sm">
-                    <span class="w-2.5 h-2.5 rounded-full bg-brandemerald"></span>
-                    Discover Financial Services ($30M)
-                </button>
-                <button data-tab="verizon" class="case-tab tab-inactive px-5 py-3 rounded-xl border text-sm font-semibold transition flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-brandblue"></span>
-                    Verizon — nSPOG
-                </button>
-                <button data-tab="webcom" class="case-tab tab-inactive px-5 py-3 rounded-xl border text-sm font-semibold transition flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-slate-500"></span>
-                    Web.com Modernization
-                </button>
-            </div>
-
-            <!-- Tab 1: Discover Financial Services -->
-            <div id="tab-discover" class="case-panel bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 border-b border-slate-200">
-                    <div>
-                        <span class="inline-block px-2.5 py-1 text-xs font-semibold rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 mb-2">Banking &amp; Financial Services</span>
-                        <h3 class="text-2xl font-bold text-navy">Discover Financial Services — Enterprise Technology Transformation</h3>
-                        <p class="text-sm text-slate-500 mt-1">Sr. IT Project Manager — Digital Transformation &bull; Riverwoods, Illinois, USA &bull; Jan 2023 – Oct 2026</p>
-                    </div>
-                    <div class="bg-slate-50 border border-slate-200 rounded-xl px-5 py-3 text-left lg:text-right shrink-0">
-                        <div class="text-xs text-slate-500 uppercase font-semibold">Portfolio Value</div>
-                        <div class="text-2xl font-extrabold text-navy">~$30.0M</div>
-                    </div>
-                </div>
-
-                <p class="mt-6 text-slate-700 leading-relaxed">
-                    Coordinated and monitored a <strong>~$30M technology transformation portfolio</strong> across 4 concurrent workstreams spanning legacy modernization, hybrid cloud infrastructure, enterprise data integration, compliance automation, and Generative AI adoption. Managed alignment across a <strong>20–35+ core delivery team</strong> and <strong>45–60 cross-functional stakeholders</strong> (engineering, cloud, data, AI/ML, cybersecurity, compliance, finance, and external vendors).
-                </p>
-
-                <h4 class="mt-8 mb-4 text-sm font-bold uppercase tracking-wider text-slate-500">4 Workstreams (Click any card to expand details)</h4>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <!-- Workstream A -->
-                    <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/50">
-                        <button class="accordion-btn w-full p-5 text-left flex items-start justify-between gap-4 hover:bg-slate-100/70 transition">
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-1">
-                                    <span class="px-2 py-0.5 text-xs font-bold rounded bg-blue-100 text-blue-800">$11.5M (38.3%)</span>
-                                    <span class="text-xs text-slate-500 font-medium">2023–2024</span>
-                                </div>
-                                <div class="font-bold text-navy">1. Hybrid Cloud &amp; Mainframe Modernization</div>
-                            </div>
-                            <svg class="accordion-icon w-5 h-5 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div class="accordion-content px-5 pb-5 text-sm text-slate-600 space-y-2 border-t border-slate-200 bg-white">
-                            <p class="pt-3"><strong>Tech Stack:</strong> AWS, Red Hat OpenShift, AWS VPC, Kubernetes, containers, microservices, enterprise APIs, legacy mainframe integration.</p>
-                            <p><strong>PM Focus:</strong> Tracked migration dependencies, infrastructure readiness, vendor deliverables, RAID logs, cutover planning, and expenditure against the $11.5M baseline.</p>
-                        </div>
-                    </div>
-
-                    <!-- Workstream B -->
-                    <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/50">
-                        <button class="accordion-btn w-full p-5 text-left flex items-start justify-between gap-4 hover:bg-slate-100/70 transition">
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-1">
-                                    <span class="px-2 py-0.5 text-xs font-bold rounded bg-emerald-100 text-emerald-800">$8.5M (28.3%)</span>
-                                    <span class="text-xs text-slate-500 font-medium">2023–2025</span>
-                                </div>
-                                <div class="font-bold text-navy">2. Compliance &amp; Risk Automation</div>
-                            </div>
-                            <svg class="accordion-icon w-5 h-5 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div class="accordion-content px-5 pb-5 text-sm text-slate-600 space-y-2 border-t border-slate-200 bg-white">
-                            <p class="pt-3"><strong>Tech Stack:</strong> Regulatory remediation workflows, Natural Language Processing (NLP), automated document &amp; policy analysis, audit-support tools, third-party risk controls.</p>
-                            <p><strong>PM Focus:</strong> Maintained requirements-to-control audit traceability, stakeholder approval tracking, UAT evidence coordination, and consultant/vendor spend oversight.</p>
-                        </div>
-                    </div>
-
-                    <!-- Workstream C -->
-                    <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/50">
-                        <button class="accordion-btn w-full p-5 text-left flex items-start justify-between gap-4 hover:bg-slate-100/70 transition">
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-1">
-                                    <span class="px-2 py-0.5 text-xs font-bold rounded bg-indigo-100 text-indigo-800">$5.5M (18.3%)</span>
-                                    <span class="text-xs text-slate-500 font-medium">2024</span>
-                                </div>
-                                <div class="font-bold text-navy">3. Cloud Data Fabric &amp; Real-Time Streaming</div>
-                            </div>
-                            <svg class="accordion-icon w-5 h-5 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div class="accordion-content px-5 pb-5 text-sm text-slate-600 space-y-2 border-t border-slate-200 bg-white">
-                            <p class="pt-3"><strong>Tech Stack:</strong> Apache Kafka, Snowflake, AWS S3, Qlik Replicate, Oracle, IBM DB2, Teradata, Microsoft SQL Server.</p>
-                            <p><strong>PM Focus:</strong> Coordinated cross-platform database replication milestones, data governance and security reviews, sensitive data protection dependencies, and production readiness.</p>
-                        </div>
-                    </div>
-
-                    <!-- Workstream D -->
-                    <div class="border border-slate-200 rounded-xl overflow-hidden bg-slate-50/50">
-                        <button class="accordion-btn w-full p-5 text-left flex items-start justify-between gap-4 hover:bg-slate-100/70 transition">
-                            <div>
-                                <div class="flex flex-wrap items-center gap-2 mb-1">
-                                    <span class="px-2 py-0.5 text-xs font-bold rounded bg-teal-100 text-teal-800">$4.5M (15.0%)</span>
-                                    <span class="text-xs text-slate-500 font-medium">2023–2024</span>
-                                </div>
-                                <div class="font-bold text-navy">4. GenAI Customer Care Rollout</div>
-                            </div>
-                            <svg class="accordion-icon w-5 h-5 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div class="accordion-content px-5 pb-5 text-sm text-slate-600 space-y-2 border-t border-slate-200 bg-white">
-                            <p class="pt-3"><strong>Tech Stack:</strong> Google Cloud Vertex AI, Generative AI, LLMs, NLP, knowledge retrieval &amp; summarization, AI guardrails.</p>
-                            <p><strong>PM Focus:</strong> Facilitated AI governance with legal, compliance, cybersecurity, and engineering; managed privacy, accuracy, and adoption risks across UAT and rollout.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tab 2: Verizon / nSPOG -->
-            <div id="tab-verizon" class="case-panel hidden bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 border-b border-slate-200">
-                    <div>
-                        <span class="inline-block px-2.5 py-1 text-xs font-semibold rounded-md bg-blue-50 text-blue-700 border border-blue-200 mb-2">Telecommunications &bull; Radiant Digital Solutions</span>
-                        <h3 class="text-2xl font-bold text-navy">Verizon — Network Single Pane of Glass (nSPOG)</h3>
-                        <p class="text-sm text-slate-500 mt-1">Project Coordinator / Project Manager (evolved from Business Analyst) &bull; Hyderabad, India &bull; 2016 – Aug 2022</p>
-                    </div>
-                    <div class="bg-slate-50 border border-slate-200 rounded-xl px-5 py-3 text-left lg:text-right shrink-0">
-                        <div class="text-xs text-slate-500 uppercase font-semibold">Scale</div>
-                        <div class="text-xl font-extrabold text-navy">10,000+ Users</div>
-                        <div class="text-xs text-slate-500">20+ Legacy Apps Unified</div>
-                    </div>
-                </div>
-
-                <p class="mt-6 text-slate-700 leading-relaxed">
-                    Unified <strong>20+ legacy network engineering applications</strong> into a single desktop, web, and mobile experience supporting <strong>10,000+ global Verizon Network Systems Engineering specialists</strong>. Eliminated fragmented workflows through guided task navigation, automated field population, and GPS/camera mobile enablement for field technicians.
-                </p>
-
-                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandblue mb-1">Workstream</div>
-                        <h4 class="font-bold text-navy">nSPOG Core Platform</h4>
-                        <p class="text-sm text-slate-600 mt-2">Desktop, web, and native mobile consolidation, legacy API integration, SIT/UAT coordination, and release readiness.</p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandblue mb-1">Workstream</div>
-                        <h4 class="font-bold text-navy">Task Mgmt &amp; Digital Assistant</h4>
-                        <p class="text-sm text-slate-600 mt-2">Enterprise Task Management &amp; App Modernization plus Intelligent Automation &amp; Digital Network Assistant (chatbot/RPA workflows).</p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandblue mb-1">Workstream</div>
-                        <h4 class="font-bold text-navy">Data Governance &amp; Classification</h4>
-                        <p class="text-sm text-slate-600 mt-2">Enterprise data asset classification, governance documentation, data ownership, and security/compliance coordination.</p>
-                    </div>
-                </div>
-
-                <!-- Transparency Note -->
-                <div class="mt-6 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900">
-                    <strong>Program Context &amp; Transparency Note:</strong> Industry recognition associated with the Verizon program includes the <em>Digital Edge 50 Award</em> and Verizon's appearance on <em>IDG's 2020 CIO 100 list</em> (cited as program-level context, not personal awards). Combined Radiant Digital portfolio planning value of <strong>~$2.1M</strong> across Verizon and Web.com represents <em>illustrative planning figures</em>.
-                </div>
-            </div>
-
-            <!-- Tab 3: Web.com -->
-            <div id="tab-webcom" class="case-panel hidden bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 border-b border-slate-200">
-                    <div>
-                        <span class="inline-block px-2.5 py-1 text-xs font-semibold rounded-md bg-slate-100 text-slate-700 border border-slate-300 mb-2">Digital Services / Technology &bull; Radiant Digital Solutions</span>
-                        <h3 class="text-2xl font-bold text-navy">Web.com — Enterprise Digital Platform Modernization</h3>
-                        <p class="text-sm text-slate-500 mt-1">Project Coordinator / Project Manager &bull; Hyderabad, India &bull; 2016 – Aug 2022</p>
-                    </div>
-                </div>
-
-                <p class="mt-6 text-slate-700 leading-relaxed">
-                    Supported digital platform modernization across customer onboarding, billing, domain registration, hosting, and API integrations. Coordinated development, UI/UX, QA, and back-office dependencies from business analysis through UAT and release readiness.
-                </p>
-
-                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandemerald mb-1">Workstream A</div>
-                        <h4 class="font-bold text-navy">Legacy Platform &amp; Billing Modernization</h4>
-                        <p class="text-sm text-slate-600 mt-2">Modularizing monolithic account and billing systems using <strong>.NET, Angular, Java Spring Boot, and REST APIs</strong> to improve maintainability and platform scalability.</p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandemerald mb-1">Workstream B</div>
-                        <h4 class="font-bold text-navy">SMB Customer Experience &amp; Self-Service Portals</h4>
-                        <p class="text-sm text-slate-600 mt-2">Streamlined domain/hosting workflows, website-builder integration, e-commerce storefront provisioning, and customer onboarding portals.</p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-                        <div class="text-xs font-bold uppercase text-brandemerald mb-1">Workstream C</div>
-                        <h4 class="font-bold text-navy">API Integration &amp; QA Automation</h4>
-                        <p class="text-sm text-slate-600 mt-2">Standardized back-office API integrations across acquired platforms, automated regression testing, and CI/CD release-cycle coordination.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="surface-card rounded-xl p-5">
+          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~90%</div>
+          <div class="text-sm font-medium text-[#f5f2eb] mt-1">On-Time Milestone Delivery</div>
+          <div class="text-xs text-[#b5aea4] mt-0.5">Structured governance &amp; RAID</div>
         </div>
-    </section>
-
-    <!-- 3. FINANCIAL & GOVERNANCE PROOF SECTION -->
-    <section id="budget" class="py-16 sm:py-20 bg-white border-y border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-brandemerald">Financial Governance</span>
-                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">$30M Portfolio Budget &amp; Cost Breakdown</h2>
-                <p class="mt-3 text-slate-600">Interactive view of Discover Financial Services' $30M transformation portfolio allocation and detailed cost-category governance across each workstream.</p>
-            </div>
-
-            <!-- Charts Row -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
-                <div class="bg-slatebg border border-slate-200 rounded-2xl p-6">
-                    <h3 class="text-base font-bold text-navy mb-4">Allocation Share (% of $30M)</h3>
-                    <div class="relative h-72 flex items-center justify-center">
-                        <canvas id="donutChart"></canvas>
-                    </div>
-                </div>
-                <div class="bg-slatebg border border-slate-200 rounded-2xl p-6">
-                    <h3 class="text-base font-bold text-navy mb-4">Workstream Budget Comparison ($ Millions)</h3>
-                    <div class="relative h-72">
-                        <canvas id="barChart"></canvas>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Cost Category Breakdown Selector & Table -->
-            <div class="bg-slatebg border border-slate-200 rounded-2xl p-6 sm:p-8 mb-12">
-                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-                    <div>
-                        <h3 class="text-xl font-bold text-navy">Cost Category Breakdown</h3>
-                        <p class="text-sm text-slate-500">Select a workstream to inspect exact approved budget allocations.</p>
-                    </div>
-                    <select id="workstream-select" aria-label="Select Workstream" class="px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-semibold text-navy focus:outline-none focus:ring-2 focus:ring-brandblue shadow-sm">
-                        <option value="hybrid">Hybrid Cloud &amp; Mainframe ($11.5M)</option>
-                        <option value="compliance">Compliance &amp; Risk Automation ($8.5M)</option>
-                        <option value="data">Cloud Data Fabric &amp; Streaming ($5.5M)</option>
-                        <option value="genai">GenAI Customer Care Rollout ($4.5M)</option>
-                    </select>
-                </div>
-
-                <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="bg-navy text-white text-xs uppercase tracking-wider">
-                                <th class="py-3.5 px-5 font-semibold">Cost Category</th>
-                                <th class="py-3.5 px-5 font-semibold text-right">Approved Budget</th>
-                                <th class="py-3.5 px-5 font-semibold text-right">Share of Workstream</th>
-                            </tr>
-                        </thead>
-                        <tbody id="budget-table-body" class="divide-y divide-slate-200 text-sm text-slate-700">
-                            <!-- Populated by JS -->
-                        </tbody>
-                        <tfoot id="budget-table-foot" class="bg-slate-50 font-bold text-navy text-sm border-t-2 border-slate-300">
-                            <!-- Populated by JS -->
-                        </tfoot>
-                    </table>
-                </div>
-            </div>
-
-            <!-- 3-Step Variance Governance Block -->
-            <div>
-                <h3 class="text-xl font-bold text-navy mb-6">How I Manage Budget Variances</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="relative p-6 rounded-2xl bg-slatebg border border-slate-200">
-                        <div class="w-9 h-9 rounded-full bg-navy text-white font-bold text-sm flex items-center justify-center mb-4">01</div>
-                        <h4 class="font-bold text-navy text-base">Baseline vs. Actual &amp; Forecast</h4>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Track planned expenditure against actuals and rolling forecasts across all four workstreams, flagging early utilization variances before they compound.</p>
-                    </div>
-                    <div class="relative p-6 rounded-2xl bg-slatebg border border-slate-200">
-                        <div class="w-9 h-9 rounded-full bg-brandblue text-white font-bold text-sm flex items-center justify-center mb-4">02</div>
-                        <h4 class="font-bold text-navy text-base">Root-Cause Triage</h4>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Partner with workstream leads and finance stakeholders to isolate drivers—resource utilization, vendor spend, scope changes, or schedule delays.</p>
-                    </div>
-                    <div class="relative p-6 rounded-2xl bg-slatebg border border-slate-200">
-                        <div class="w-9 h-9 rounded-full bg-brandemerald text-navy font-bold text-sm flex items-center justify-center mb-4">03</div>
-                        <h4 class="font-bold text-navy text-base">Corrective Action &amp; Escalation</h4>
-                        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Coordinate corrective actions, update financial forecasts, and escalate material budget risks through steering-committee governance channels.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="surface-card rounded-xl p-5">
+          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">4 Workstreams</div>
+          <div class="text-sm font-medium text-[#f5f2eb] mt-1">Concurrent Initiatives</div>
+          <div class="text-xs text-[#b5aea4] mt-0.5">AI, Cloud, Data &amp; Compliance</div>
         </div>
-    </section>
-
-    <!-- 4. AI-ENABLED PMO & OPERATING STACK -->
-    <section id="pmo-stack" class="py-16 sm:py-20 bg-slatebg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-brandblue">Modern Delivery</span>
-                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">AI-Enabled PMO &amp; Operating Stack</h2>
-                <p class="mt-3 text-slate-600">Combining disciplined enterprise PMO governance with practical Generative AI workflows to eliminate manual overhead and sharpen executive visibility.</p>
-            </div>
-
-            <!-- AI Impact Highlight Banner -->
-            <div class="bg-navy text-white rounded-2xl p-6 sm:p-8 mb-10 grid grid-cols-1 md:grid-cols-3 gap-6 border border-slate-800">
-                <div class="border-l-4 border-brandemerald pl-4">
-                    <div class="text-3xl font-extrabold text-brandemerald">~30%</div>
-                    <div class="font-semibold mt-1">PMO Reporting Efficiency</div>
-                    <p class="text-xs text-slate-400 mt-1">Achieved via standardized frameworks, automation &amp; streamlined governance.</p>
-                </div>
-                <div class="border-l-4 border-brandblue pl-4">
-                    <div class="text-3xl font-extrabold text-brandblue">~25%</div>
-                    <div class="font-semibold mt-1">AI-Assisted Reporting Speed</div>
-                    <p class="text-xs text-slate-400 mt-1">Leveraged ChatGPT, Azure OpenAI &amp; GitHub Copilot in PMO workflows.</p>
-                </div>
-                <div class="border-l-4 border-emerald-400 pl-4">
-                    <div class="text-3xl font-extrabold text-emerald-400">~20%</div>
-                    <div class="font-semibold mt-1">Workflow Acceleration</div>
-                    <p class="text-xs text-slate-400 mt-1">Faster synthesis of status updates, logs, and executive briefs.</p>
-                </div>
-            </div>
-
-            <!-- Grouped Skill Badges -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-navy mb-3 flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-brandblue"></span>
-                        Project &amp; PMO Tools
-                    </h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Microsoft Project</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Jira</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Asana</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Microsoft Teams</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Visio</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">WBS</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">RAID Logs</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-navy mb-3 flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-brandemerald"></span>
-                        Reporting &amp; Analytics
-                    </h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Power BI</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Excel KPI Dashboards</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">MIS Reporting</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Executive Status Decks</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-navy mb-3 flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-indigo-600"></span>
-                        Delivery &amp; Governance
-                    </h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Agile / Scrum</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Waterfall &amp; Hybrid</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">SDLC</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">UAT Coordination</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Hypercare &amp; Go-Live</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
-                    <h3 class="font-bold text-navy mb-3 flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-sky-500"></span>
-                        Cloud &amp; AI Platforms
-                    </h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">AWS</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Microsoft Azure</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Google Cloud (GCP)</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Vertex AI</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">ChatGPT / Copilot</span>
-                    </div>
-                </div>
-
-                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm md:col-span-2">
-                    <h3 class="font-bold text-navy mb-3 flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-slate-600"></span>
-                        Databases &amp; Enterprise Integration
-                    </h3>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">MS SQL Server</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Oracle 11g</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">REST APIs</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">SOAP Services</span>
-                        <span class="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700">Enterprise App Integration</span>
-                    </div>
-                </div>
-            </div>
+        <div class="surface-card rounded-xl p-5">
+          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~30%</div>
+          <div class="text-sm font-medium text-[#f5f2eb] mt-1">PMO Reporting Efficiency</div>
+          <div class="text-xs text-[#b5aea4] mt-0.5">Standardized &amp; AI-accelerated</div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- 5. CREDENTIALS & EDUCATION SECTION -->
-    <section id="credentials" class="py-16 sm:py-20 bg-white border-t border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-brandemerald">Verified Qualifications</span>
-                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-navy tracking-tight">Credentials &amp; Education</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Project Management -->
-                <div class="p-6 rounded-2xl bg-slatebg border border-slate-200">
-                    <div class="w-10 h-10 rounded-lg bg-blue-100 text-brandblue flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-navy mb-3">Project Management</h3>
-                    <ul class="space-y-3 text-sm text-slate-700">
-                        <li class="flex items-start gap-2">
-                            <span class="text-brandemerald font-bold">&bull;</span>
-                            <div><strong>PMP</strong> — Project Management Professional (PMI)</div>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-brandemerald font-bold">&bull;</span>
-                            <div><strong>PMI-ACP</strong> — Agile Certified Practitioner (PMI)</div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- AI & Cloud -->
-                <div class="p-6 rounded-2xl bg-slatebg border border-slate-200">
-                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-brandemerald flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-navy mb-3">AI &amp; Cloud</h3>
-                    <ul class="space-y-3 text-sm text-slate-700">
-                        <li class="flex items-start gap-2">
-                            <span class="text-brandblue font-bold">&bull;</span>
-                            <div><strong>Microsoft Certified:</strong> Azure AI Fundamentals (AI-900)</div>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-brandblue font-bold">&bull;</span>
-                            <div><strong>AWS Certified</strong> AI Practitioner</div>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <span class="text-brandblue font-bold">&bull;</span>
-                            <div><strong>Google Cloud Certified:</strong> Generative AI Leader</div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Education -->
-                <div class="p-6 rounded-2xl bg-slatebg border border-slate-200">
-                    <div class="w-10 h-10 rounded-lg bg-slate-200 text-navy flex items-center justify-center mb-4">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-navy mb-3">Education</h3>
-                    <div class="text-sm text-slate-700">
-                        <p class="font-bold text-navy">Master of Science in IT Project Management</p>
-                        <p class="text-slate-600 mt-1">Indiana Wesleyan University, USA</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. EXECUTIVE CONTACT FOOTER -->
-    <footer id="contact" class="bg-navy text-white pt-16 pb-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 pb-12 border-b border-slate-800">
-                <div class="max-w-xl">
-                    <span class="text-xs font-bold uppercase tracking-widest text-brandemerald">Get In Touch</span>
-                    <h2 class="mt-2 text-3xl font-extrabold tracking-tight">Let's Discuss Your Next Transformation Initiative</h2>
-                    <p class="mt-3 text-slate-400 text-sm sm:text-base">
-                        Based in Dubai, UAE. Open to Senior IT Project Manager, Program Manager, and PMO Leadership opportunities.
-                    </p>
-                </div>
-
-                <div class="flex flex-wrap gap-3">
-                    <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="inline-flex items-center px-6 py-3 rounded-lg bg-brandemerald text-navy font-semibold hover:bg-emerald-400 transition shadow-md">
-                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        Email Mirza
-                    </a>
-                    <button id="copy-email-btn" class="inline-flex items-center px-5 py-3 rounded-lg bg-slate-800 border border-slate-700 text-white font-semibold hover:bg-slate-700 transition">
-                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                        Copy Email
-                    </button>
-                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-3 rounded-lg bg-brandblue text-white font-semibold hover:bg-blue-500 transition">
-                        LinkedIn
-                    </a>
-                </div>
-            </div>
-
-            <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-                <p>&copy; 2026 Mirza Sultan Moinuddin &bull; <span class="text-slate-300">mirzasultan.com</span></p>
-                <p>Dubai, UAE &bull; mirzasultanmoinuddin@hotmail.com</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Toast Notification for Copy Email -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-slate-900 text-white border border-brandemerald/60 px-5 py-3 rounded-xl shadow-2xl text-sm font-medium flex items-center gap-2 transition-all duration-300 toast-enter pointer-events-none">
-        <svg class="w-5 h-5 text-brandemerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-        Email copied to clipboard!
+  <!-- Case Studies -->
+  <section id="case-studies" class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs uppercase tracking-widest text-[#e0c892] font-semibold">Selected Engagements</p>
+        <h2 class="text-3xl font-bold text-[#f5f2eb] mt-1">Flagship Case Studies</h2>
+      </div>
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Case studies">
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="true" data-tab="discover">
+          Discover ($30M)
+        </button>
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="false" data-tab="verizon">
+          Verizon (nSPOG)
+        </button>
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="false" data-tab="webcom">
+          Web.com
+        </button>
+      </div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // 1. Mobile Menu Toggle
-            const mobileBtn = document.getElementById('mobile-menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            mobileBtn.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
-            });
-            mobileMenu.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-            });
+    <div id="caseStudyPanel" class="surface-card rounded-2xl p-6 sm:p-8 space-y-6"></div>
+  </section>
 
-            // 2. Interactive Case Study Tabs
-            const tabs = document.querySelectorAll('.case-tab');
-            const panels = document.querySelectorAll('.case-panel');
-            tabs.forEach(tab => {
-                tab.addEventListener('click', () => {
-                    const target = tab.dataset.tab;
-                    tabs.forEach(t => {
-                        t.classList.remove('tab-active');
-                        t.classList.add('tab-inactive');
-                    });
-                    tab.classList.add('tab-active');
-                    tab.classList.remove('tab-inactive');
+  <!-- Budget & Governance -->
+  <section id="budget" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
+    <div class="mb-8">
+      <p class="text-xs uppercase tracking-widest text-[#e0c892] font-semibold">Financial Oversight</p>
+      <h2 class="text-3xl font-bold text-[#f5f2eb] mt-1">Portfolio Budget &amp; Cost Breakdown</h2>
+      <p class="text-sm text-[#b5aea4] mt-2">
+        Discover Financial Services allocation (~$30M total; percentages rounded). Radiant Digital figures ($2.1M) are illustrative planning allocations.
+      </p>
+    </div>
 
-                    panels.forEach(p => p.classList.add('hidden'));
-                    document.getElementById(`tab-${target}`).classList.remove('hidden');
-                });
-            });
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-5 surface-card rounded-2xl p-6">
+        <canvas id="budgetChart" height="260"></canvas>
+      </div>
 
-            // 3. Workstream Accordions (Discover)
-            document.querySelectorAll('.accordion-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const content = btn.nextElementSibling;
-                    const icon = btn.querySelector('.accordion-icon');
-                    content.classList.toggle('open');
-                    icon.classList.toggle('rotate-180');
-                });
-            });
+      <div class="lg:col-span-7 surface-card rounded-2xl p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <h3 class="text-lg font-semibold text-[#f5f2eb]">Workstream Cost Categories</h3>
+          <select id="workstreamSelect" class="bg-[#111111] border border-[#f5f2eb]/20 rounded-lg px-3 py-2 text-sm text-[#f5f2eb]">
+            <option value="hybrid">Hybrid Cloud &amp; Mainframe ($11.5M)</option>
+            <option value="compliance">Compliance &amp; Risk Automation ($8.5M)</option>
+            <option value="data">Cloud Data Fabric &amp; Streaming ($5.5M)</option>
+            <option value="genai">GenAI Customer Care Rollout ($4.5M)</option>
+          </select>
+        </div>
 
-            // 4. Cost Category Data & Table Rendering
-            const budgetData = {
-                hybrid: {
-                    total: 11500000,
-                    rows: [
-                        { cat: 'Application Modernization & Microservices', val: 2500000 },
-                        { cat: 'Cloud Infrastructure & AWS Services', val: 2400000 },
-                        { cat: 'Systems Integrator & Technology Vendors', val: 1800000 },
-                        { cat: 'Red Hat OpenShift & Container Platform', val: 1600000 },
-                        { cat: 'Migration, Integration & Testing', val: 1200000 },
-                        { cat: 'Project Management & Architecture', val: 1000000 },
-                        { cat: 'Security, Deployment & Operational Readiness', val: 1000000 }
-                    ]
-                },
-                compliance: {
-                    total: 8500000,
-                    rows: [
-                        { cat: 'Compliance Workflow Development', val: 1800000 },
-                        { cat: 'Risk Automation & Control Systems', val: 1500000 },
-                        { cat: 'NLP & Document Processing Solutions', val: 1200000 },
-                        { cat: 'External Compliance Consultants & Vendors', val: 1200000 },
-                        { cat: 'Regulatory Data Integration', val: 1000000 },
-                        { cat: 'Testing, Validation & Audit Tooling', val: 900000 },
-                        { cat: 'Project Management & Governance', val: 500000 },
-                        { cat: 'Security & Deployment', val: 400000 }
-                    ]
-                },
-                data: {
-                    total: 5500000,
-                    rows: [
-                        { cat: 'Apache Kafka Streaming Infrastructure', val: 1100000 },
-                        { cat: 'Snowflake Data Platform', val: 1000000 },
-                        { cat: 'Data Engineering & Pipeline Development', val: 900000 },
-                        { cat: 'Qlik Replicate & Data Integration', val: 850000 },
-                        { cat: 'AWS S3 Cloud Storage', val: 650000 },
-                        { cat: 'Data Security, Tokenization & Governance', val: 500000 },
-                        { cat: 'Project Management, Testing & Deployment', val: 500000 }
-                    ]
-                },
-                genai: {
-                    total: 4500000,
-                    rows: [
-                        { cat: 'AI Application & Integration Development', val: 1000000 },
-                        { cat: 'Google Cloud Vertex AI Infrastructure', val: 900000 },
-                        { cat: 'LLM, Knowledge Retrieval & Summarization', val: 750000 },
-                        { cat: 'Data Preparation & Knowledge Integration', val: 600000 },
-                        { cat: 'AI Governance, Security & Guardrails', val: 500000 },
-                        { cat: 'Testing, UAT & Business Validation', val: 350000 },
-                        { cat: 'Project Management & Change Management', val: 250000 },
-                        { cat: 'Deployment & Operational Readiness', val: 150000 }
-                    ]
-                }
-            };
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left">
+            <thead class="text-xs uppercase text-[#b5aea4] border-b border-[#f5f2eb]/10">
+              <tr>
+                <th class="py-2.5 pr-4">Cost Category</th>
+                <th class="py-2.5 text-right">Allocation</th>
+              </tr>
+            </thead>
+            <tbody id="costTableBody" class="divide-y divide-[#f5f2eb]/10 text-[#e5e0d7]"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            const fmtCurrency = (num) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(num);
-            const tbody = document.getElementById('budget-table-body');
-            const tfoot = document.getElementById('budget-table-foot');
-            const select = document.getElementById('workstream-select');
+  <!-- PMO Stack -->
+  <section id="pmo-stack" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
+    <h2 class="text-3xl font-bold text-[#f5f2eb] mb-6">AI-Enabled PMO &amp; Delivery Stack</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="surface-card rounded-xl p-6 space-y-2">
+        <h3 class="font-semibold text-[#e0c892]">PMO &amp; Governance</h3>
+        <p class="text-sm text-[#d6d0c7]">Microsoft Project, Jira, Asana, MS Teams, Visio, WBS, RAID logs, change control, executive dashboards.</p>
+      </div>
+      <div class="surface-card rounded-xl p-6 space-y-2">
+        <h3 class="font-semibold text-[#e0c892]">Cloud, AI &amp; Data</h3>
+        <p class="text-sm text-[#d6d0c7]">AWS, Azure, GCP, Vertex AI, Azure OpenAI, ChatGPT, GitHub Copilot, Snowflake, Kafka, Power BI, SQL Server, Oracle.</p>
+      </div>
+      <div class="surface-card rounded-xl p-6 space-y-2">
+        <h3 class="font-semibold text-[#e0c892]">Delivery &amp; Compliance</h3>
+        <p class="text-sm text-[#d6d0c7]">Agile, Scrum, Waterfall, Hybrid, SDLC, REST/SOAP APIs, SIT/UAT, release readiness, audit traceability.</p>
+      </div>
+    </div>
+  </section>
 
-            function renderTable(key) {
-                const ws = budgetData[key];
-                tbody.innerHTML = ws.rows.map(r => {
-                    const pct = ((r.val / ws.total) * 100).toFixed(1);
-                    return `
-                        <tr class="hover:bg-slate-50 transition">
-                            <td class="py-3.5 px-5 font-medium text-navy">${r.cat}</td>
-                            <td class="py-3.5 px-5 text-right font-semibold">${fmtCurrency(r.val)}</td>
-                            <td class="py-3.5 px-5 text-right text-slate-500">${pct}%</td>
-                        </tr>
-                    `;
-                }).join('');
-                tfoot.innerHTML = `
-                    <tr>
-                        <td class="py-3.5 px-5">Total Approved Allocation</td>
-                        <td class="py-3.5 px-5 text-right">${fmtCurrency(ws.total)}</td>
-                        <td class="py-3.5 px-5 text-right">100.0%</td>
-                    </tr>
-                `;
-            }
+  <!-- Credentials & Contact -->
+  <section id="credentials" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 space-y-4">
+        <h2 class="text-2xl font-bold text-[#f5f2eb]">Certifications &amp; Education</h2>
+        <ul class="space-y-2.5 text-sm text-[#e5e0d7]">
+          <li>&bull; <strong class="text-[#f5f2eb]">PMP</strong> &mdash; Project Management Institute (PMI)</li>
+          <li>&bull; <strong class="text-[#f5f2eb]">PMI-ACP</strong> &mdash; Agile Certified Practitioner (PMI)</li>
+          <li>&bull; <strong class="text-[#f5f2eb]">Microsoft Certified: Azure AI Fundamentals (AI-900)</strong></li>
+          <li>&bull; <strong class="text-[#f5f2eb]">AWS Certified AI Practitioner</strong></li>
+          <li>&bull; <strong class="text-[#f5f2eb]">Google Cloud Certified &mdash; Generative AI Leader</strong></li>
+          <li>&bull; <strong class="text-[#f5f2eb]">Master of Science in IT Project Management</strong> &mdash; Indiana Wesleyan University, USA</li>
+        </ul>
+      </div>
 
-            select.addEventListener('change', (e) => renderTable(e.target.value));
-            renderTable('hybrid');
+      <div id="contact" class="lg:col-span-5 surface-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
+        <div class="space-y-2">
+          <h2 class="text-2xl font-bold text-[#f5f2eb]">Direct Contact</h2>
+          <p class="text-sm text-[#d6d0c7]">Open to Senior IT Project Manager, AI Delivery Lead, and PMO leadership roles in Dubai, GCC, and enterprise programs.</p>
+        </div>
+        <div class="space-y-3 text-sm">
+          <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="block gold-btn text-center font-semibold py-3 rounded-lg transition">
+            Email mirzasultanmoinuddin@hotmail.com
+          </a>
+          <a href="./MirzaSM%20PM.pdf" download="Mirza-Sultan-Moinuddin-Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#f5f2eb]/20 text-[#f5f2eb] hover:border-[#c8a96a]/60 transition">
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            // 5. Chart.js Visualizations ($30M Portfolio)
-            const labels = [
-                'Hybrid Cloud & Mainframe',
-                'Compliance & Risk Automation',
-                'Cloud Data Fabric & Streaming',
-                'GenAI Customer Care'
-            ];
-            const values = [11.5, 8.5, 5.5, 4.5];
-            const colors = ['#2563eb', '#10b981', '#6366f1', '#0f172a'];
+  <footer class="border-t border-[#f5f2eb]/10 py-8 text-center text-xs text-[#b5aea4]">
+    &copy; 2026 Mirza Sultan Moinuddin &bull; mirzasultan.com
+  </footer>
 
-            new Chart(document.getElementById('donutChart'), {
-                type: 'doughnut',
-                data: {
-                    labels: labels,
-                    datasets: [{
-                        data: [38.3, 28.3, 18.3, 15.0],
-                        backgroundColor: colors,
-                        borderWidth: 2,
-                        borderColor: '#f8fafc',
-                        hoverOffset: 8
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: {
-                        legend: {
-                            position: 'bottom',
-                            labels: { boxWidth: 12, font: { family: 'Inter', size: 12 } }
-                        },
-                        tooltip: {
-                            callbacks: {
-                                label: ctx => ` ${ctx.label}: ${ctx.raw}%`
-                            }
-                        }
-                    },
-                    cutout: '62%'
-                }
-            });
+  <script>
+    const CASE_STUDIES = {
+      discover: {
+        title: "Discover Financial Services — Enterprise Technology Transformation (~$30M)",
+        meta: "Sr. IT Project Manager — Digital Transformation | Jan 2023 – Oct 2026 | Banking & Financial Services",
+        summary: "Coordinated delivery governance across four concurrent workstreams (~$30M total) spanning hybrid cloud modernization, compliance automation, real-time data streaming, and Generative AI customer care with 20–35+ core delivery members and 45–60 cross-functional stakeholders.",
+        bullets: [
+          "Hybrid Cloud & Mainframe ($11.5M, 38.3%): AWS, OpenShift, Kubernetes, microservices, legacy cutover governance.",
+          "Compliance & Risk Automation ($8.5M, 28.3%): NLP document workflows, control evidence, audit traceability.",
+          "Cloud Data Fabric & Streaming ($5.5M, 18.3%): Kafka, Snowflake, AWS S3, Qlik Replicate, Oracle/DB2/SQL Server.",
+          "GenAI Customer Care Rollout ($4.5M, 15.0%): Vertex AI, LLM knowledge retrieval, guardrails, UAT & adoption."
+        ]
+      },
+      verizon: {
+        title: "Verizon — Network Single Pane of Glass (nSPOG) & Telecom Modernization",
+        meta: "Radiant Digital Solutions | 2016 – Aug 2022 | Telecommunications",
+        summary: "Consolidated workflows across 20+ legacy engineering applications supporting 10,000+ network specialists, alongside enterprise task management, intelligent automation/assistant, and data governance workstreams ($1.55M illustrative planning scope).",
+        bullets: [
+          "Unified desktop, web, and mobile workflows with guided navigation and API integrations.",
+          "Managed requirements traceability, dependency trackers, SIT/UAT coordination, and release readiness.",
+          "Program-level industry context includes Digital Edge 50 and CIO 100 recognition (not personal awards)."
+        ]
+      },
+      webcom: {
+        title: "Web.com — Digital Platform & Customer Experience Modernization",
+        meta: "Radiant Digital Solutions | 2016 – Aug 2022 | Digital Services",
+        summary: "Supported legacy billing/platform modernization, SMB self-service portals, and API/QA automation across acquired systems ($550K illustrative planning scope).",
+        bullets: [
+          "Coordinated front-end/back-end dependencies across .NET, Angular, Java Spring Boot, and REST APIs.",
+          "Supported onboarding, domain/hosting self-service workflows, automated regression testing, and CI/CD releases."
+        ]
+      }
+    };
 
-            new Chart(document.getElementById('barChart'), {
-                type: 'bar',
-                data: {
-                    labels: ['Hybrid Cloud', 'Compliance & Risk', 'Cloud Data Fabric', 'GenAI Care'],
-                    datasets: [{
-                        label: 'Budget ($ Millions)',
-                        data: values,
-                        backgroundColor: colors,
-                        borderRadius: 8,
-                        barThickness: 38
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: {
-                        legend: { display: false },
-                        tooltip: {
-                            callbacks: {
-                                label: ctx => ` $${ctx.raw}M`
-                            }
-                        }
-                    },
-                    scales: {
-                        y: {
-                            beginAtZero: true,
-                            max: 14,
-                            ticks: {
-                                callback: v => `$${v}M`,
-                                font: { family: 'Inter', size: 11 }
-                            },
-                            grid: { color: '#e2e8f0' }
-                        },
-                        x: {
-                            ticks: { font: { family: 'Inter', size: 11, weight: '600' } },
-                            grid: { display: false }
-                        }
-                    }
-                }
-            });
+    const COST_BREAKDOWNS = {
+      hybrid: [
+        ["Cloud Infrastructure & AWS Services", "$2,400,000"],
+        ["Application Modernization & Microservices", "$2,500,000"],
+        ["Red Hat OpenShift & Container Platform", "$1,600,000"],
+        ["Systems Integrator & Technology Vendors", "$1,800,000"],
+        ["Migration, Integration & Testing", "$1,200,000"],
+        ["Project Management & Architecture", "$1,000,000"],
+        ["Security, Deployment & Operational Readiness", "$1,000,000"]
+      ],
+      compliance: [
+        ["Compliance Workflow Development", "$1,800,000"],
+        ["Risk Automation & Control Systems", "$1,500,000"],
+        ["NLP & Document Processing Solutions", "$1,200,000"],
+        ["External Compliance Consultants & Vendors", "$1,200,000"],
+        ["Regulatory Data Integration", "$1,000,000"],
+        ["Testing, Validation & Audit Tooling", "$900,000"],
+        ["Project Management & Governance", "$500,000"],
+        ["Security & Deployment", "$400,000"]
+      ],
+      data: [
+        ["Apache Kafka Streaming Infrastructure", "$1,100,000"],
+        ["Snowflake Data Platform", "$1,000,000"],
+        ["Data Engineering & Pipeline Development", "$900,000"],
+        ["Qlik Replicate & Data Integration", "$850,000"],
+        ["AWS S3 Cloud Storage", "$650,000"],
+        ["Data Security, Tokenization & Governance", "$500,000"],
+        ["Project Management, Testing & Deployment", "$500,000"]
+      ],
+      genai: [
+        ["AI Application & Integration Development", "$1,000,000"],
+        ["Google Cloud Vertex AI Infrastructure", "$900,000"],
+        ["LLM, Knowledge Retrieval & Summarization", "$750,000"],
+        ["Data Preparation & Knowledge Integration", "$600,000"],
+        ["AI Governance, Security & Guardrails", "$500,000"],
+        ["Testing, UAT & Business Validation", "$350,000"],
+        ["Project Management & Change Management", "$250,000"],
+        ["Deployment & Operational Readiness", "$150,000"]
+      ]
+    };
 
-            // 6. Copy Email Button (iframe-safe execCommand fallback)
-            const copyBtn = document.getElementById('copy-email-btn');
-            const toast = document.getElementById('toast');
-            copyBtn.addEventListener('click', () => {
-                const email = 'mirzasultanmoinuddin@hotmail.com';
-                const tempInput = document.createElement('textarea');
-                tempInput.value = email;
-                document.body.appendChild(tempInput);
-                tempInput.select();
-                try {
-                    document.execCommand('copy');
-                    toast.classList.remove('toast-enter');
-                    toast.classList.add('toast-show');
-                    setTimeout(() => {
-                        toast.classList.remove('toast-show');
-                        toast.classList.add('toast-enter');
-                    }, 2800);
-                } catch (err) {
-                    console.error('Copy failed', err);
-                }
-                document.body.removeChild(tempInput);
-            });
-        });
-    </script>
+    const panel = document.getElementById("caseStudyPanel");
+    const tabs = document.querySelectorAll(".tab-btn");
+
+    function renderCaseStudy(key) {
+      const item = CASE_STUDIES[key];
+      panel.innerHTML = `
+        <div class="space-y-2">
+          <h3 class="text-2xl font-bold text-[#f5f2eb]">${item.title}</h3>
+          <p class="text-sm text-[#e0c892]">${item.meta}</p>
+        </div>
+        <p class="text-[#d6d0c7] leading-relaxed">${item.summary}</p>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-[#e5e0d7]">
+          ${item.bullets.map((b) => `<li class="bg-[#111111] border border-[#f5f2eb]/10 rounded-xl p-4">${b}</li>`).join("")}
+        </ul>
+      `;
+      tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === key)));
+    }
+
+    tabs.forEach((tab) => tab.addEventListener("click", () => renderCaseStudy(tab.dataset.tab)));
+    renderCaseStudy("discover");
+
+    const select = document.getElementById("workstreamSelect");
+    const tbody = document.getElementById("costTableBody");
+
+    function renderCostTable(key) {
+      tbody.innerHTML = COST_BREAKDOWNS[key]
+        .map(([cat, amt]) => `<tr><td class="py-2.5 pr-4">${cat}</td><td class="py-2.5 text-right font-medium text-[#e0c892]">${amt}</td></tr>`)
+        .join("");
+    }
+
+    select.addEventListener("change", (e) => renderCostTable(e.target.value));
+    renderCostTable("hybrid");
+
+    const ctx = document.getElementById("budgetChart");
+    new Chart(ctx, {
+      type: "doughnut",
+      data: {
+        labels: [
+          "Hybrid Cloud ($11.5M)",
+          "Compliance & Risk ($8.5M)",
+          "Cloud Data Fabric ($5.5M)",
+          "GenAI Customer Care ($4.5M)"
+        ],
+        datasets: [{
+          data: [11.5, 8.5, 5.5, 4.5],
+          backgroundColor: ["#c8a96a", "#e5dfd5", "#8c7a5b", "#5c564e"],
+          borderColor: "#1c1b19",
+          borderWidth: 3
+        }]
+      },
+      options: {
+        plugins: {
+          legend: {
+            position: "bottom",
+            labels: { color: "#d6d0c7", boxWidth: 12, padding: 14 }
+          }
+        }
+      }
+    });
+  </script>
 </body>
 </html>
