@@ -8,14 +8,15 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
-      --bg-main: #111111;
-      --bg-elevated: #181818;
-      --bg-card: #1c1b19;
-      --border-subtle: rgba(245, 242, 235, 0.12);
-      --gold: #c8a96a;
-      --gold-light: #e0c892;
-      --text-main: #f5f2eb;
-      --text-muted: #b5aea4;
+      --bg-main: #eef1f4;
+      --bg-card: #e3e8ed;
+      --bg-inner: #d8dfe6;
+      --border-subtle: rgba(31, 36, 43, 0.14);
+      --accent: #3a4654;
+      --accent-soft: #5a6776;
+      --accent-dark: #27303a;
+      --text-main: #1f242b;
+      --text-muted: #525c68;
     }
 
     body {
@@ -24,117 +25,117 @@
       font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    .hero-glow {
+    .hero-mist {
       background:
-        radial-gradient(circle at 82% 42%, rgba(200, 169, 106, 0.12), transparent 36%),
-        radial-gradient(circle at 18% 15%, rgba(245, 242, 235, 0.05), transparent 40%),
-        linear-gradient(180deg, #161513 0%, #111111 100%);
+        radial-gradient(circle at 82% 40%, rgba(58, 70, 84, 0.10), transparent 40%),
+        linear-gradient(180deg, #f3f5f7 0%, #e6ebf0 100%);
     }
 
-    .gold-btn {
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      color: #111111;
+    .accent-btn {
+      background: linear-gradient(135deg, var(--accent-soft), var(--accent));
+      color: #eef1f4;
     }
-    .gold-btn:hover {
-      filter: brightness(1.06);
+    .accent-btn:hover {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
     }
 
     .surface-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border-subtle);
+      box-shadow: 0 8px 24px rgba(31, 36, 43, 0.05);
     }
 
     .tab-btn[aria-selected="true"] {
-      background: rgba(200, 169, 106, 0.16);
-      border-color: rgba(200, 169, 106, 0.7);
-      color: var(--gold-light);
+      background: rgba(58, 70, 84, 0.14);
+      border-color: rgba(58, 70, 84, 0.65);
+      color: var(--accent-dark);
+      font-weight: 600;
     }
   </style>
 </head>
 <body>
-  <!-- Sticky Top Navigation (Photo on left, single row on mobile & desktop) -->
-  <header style="position: sticky; top: 0; z-index: 50; background: rgba(17, 17, 17, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(245, 242, 235, 0.1);">
+  <!-- Sticky Top Navigation -->
+  <header style="position: sticky; top: 0; z-index: 50; background: rgba(238, 241, 244, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(31, 36, 43, 0.12);">
     <div style="max-width: 1152px; margin: 0 auto; padding: 0 16px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
       <a href="#overview" style="display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 1;">
         <img
           src="./My%20Photo.jpg"
           alt="Mirza Sultan Moinuddin"
-          style="width: 38px; height: 38px; border-radius: 9999px; object-fit: cover; object-position: top; border: 2px solid #c8a96a; flex-shrink: 0;"
+          style="width: 38px; height: 38px; border-radius: 9999px; object-fit: cover; object-position: top; border: 2px solid #3a4654; flex-shrink: 0;"
         />
         <span style="min-width: 0; line-height: 1.15;">
-          <span style="display: block; font-size: 14px; font-weight: 600; color: #f5f2eb; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Mirza Sultan Moinuddin</span>
-          <span style="display: block; font-size: 11px; color: #b5aea4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">mirzasultan.com</span>
+          <span style="display: block; font-size: 14px; font-weight: 600; color: #1f242b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Mirza Sultan Moinuddin</span>
+          <span style="display: block; font-size: 11px; color: #525c68; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">mirzasultan.com</span>
         </span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm text-[#d6d0c7]">
-        <a href="#overview" class="hover:text-[#e0c892] transition">Overview</a>
-        <a href="#case-studies" class="hover:text-[#e0c892] transition">Case Studies</a>
-        <a href="#budget" class="hover:text-[#e0c892] transition">Budget &amp; Governance</a>
-        <a href="#pmo-stack" class="hover:text-[#e0c892] transition">PMO Stack</a>
-        <a href="#credentials" class="hover:text-[#e0c892] transition">Credentials</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-[#3a4654]">
+        <a href="#overview" class="hover:text-[#1f242b] transition">Overview</a>
+        <a href="#case-studies" class="hover:text-[#1f242b] transition">Case Studies</a>
+        <a href="#budget" class="hover:text-[#1f242b] transition">Budget &amp; Governance</a>
+        <a href="#pmo-stack" class="hover:text-[#1f242b] transition">PMO Stack</a>
+        <a href="#credentials" class="hover:text-[#1f242b] transition">Credentials</a>
       </nav>
 
-      <a href="#contact" style="background: #c8a96a; color: #111111; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; text-decoration: none; white-space: nowrap; flex-shrink: 0;">
+      <a href="#contact" style="background: #3a4654; color: #eef1f4; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; text-decoration: none; white-space: nowrap; flex-shrink: 0;">
         Contact Me
       </a>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section id="overview" class="hero-glow border-b border-[#f5f2eb]/10">
+  <section id="overview" class="hero-mist border-b border-[#1f242b]/12">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 lg:py-20">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <!-- Left Column -->
         <div class="lg:col-span-7 space-y-5">
-          <div class="inline-flex items-start sm:items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#c8a96a]/10 text-[#e0c892] border border-[#c8a96a]/35">
-            <span class="w-2 h-2 rounded-full bg-[#e0c892] shrink-0 mt-1 sm:mt-0"></span>
+          <div class="inline-flex items-start sm:items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#3a4654]/10 text-[#27303a] border border-[#3a4654]/25">
+            <span class="w-2 h-2 rounded-full bg-[#3a4654] shrink-0 mt-1 sm:mt-0"></span>
             <span>Executive Delivery Dossier &bull; Available for Senior PM / PMO Leadership</span>
           </div>
 
-          <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#f5f2eb]">
+          <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#1f242b]">
             Mirza Sultan Moinuddin
           </h1>
 
-          <p class="text-lg sm:text-xl font-medium text-[#e5e0d7]">
+          <p class="text-lg sm:text-xl font-medium text-[#3a4654]">
             Senior IT Project Manager | PMO Leader |
-            <span class="text-[#e0c892]">AI, Cloud &amp; Enterprise Transformation</span>
+            <span class="text-[#1f242b] font-semibold">AI, Cloud &amp; Enterprise Transformation</span>
           </p>
 
-          <div class="flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-[#c7c0b6]">
+          <div class="flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-[#525c68]">
             <span>Dubai, UAE</span>
-            <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="hover:text-[#e0c892] transition">
+            <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="hover:text-[#1f242b] transition">
               mirzasultanmoinuddin@hotmail.com
             </a>
-            <a href="tel:+971569117630" class="hover:text-[#e0c892] transition">
+            <a href="tel:+971569117630" class="hover:text-[#1f242b] transition">
               +971 56 911 7630
             </a>
           </div>
 
-          <p class="text-[#d6d0c7] leading-relaxed max-w-2xl">
+          <p class="text-[#3a4654] leading-relaxed max-w-2xl">
             Senior IT Project Manager and PMO professional with 10+ years of experience delivering enterprise IT projects,
             software development initiatives, AI and cloud transformation, and technology-driven business solutions across
             Banking, Financial Services, Telecommunications, and Enterprise domains.
           </p>
 
           <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="#case-studies" class="gold-btn font-semibold px-5 py-3 rounded-lg text-sm transition">
+            <a href="#case-studies" class="accent-btn font-semibold px-5 py-3 rounded-lg text-sm transition">
               View Case Studies
             </a>
             <a
               href="./Sultan%20Moinuddin%20Updated%20Resume.pdf"
               download="Sultan Moinuddin Updated Resume.pdf"
-              class="px-5 py-3 rounded-lg text-sm font-semibold text-[#e0c892] border border-[#c8a96a]/50 bg-[#c8a96a]/10 hover:bg-[#c8a96a]/20 transition"
+              class="px-5 py-3 rounded-lg text-sm font-semibold text-[#27303a] border border-[#3a4654]/40 bg-[#e3e8ed] hover:bg-[#d8dfe6] transition"
             >
               Download Resume
             </a>
           </div>
         </div>
 
-        <!-- Right Column: Big Circular Photo Frame (DESKTOP ONLY - hidden on mobile) -->
+        <!-- Desktop-only photo -->
         <div class="hidden lg:flex lg:col-span-5 justify-end">
-          <div class="relative w-80 h-80 rounded-full p-1.5 bg-gradient-to-br from-[#e0c892] via-[#c8a96a]/70 to-[#594726] shadow-[0_24px_60px_rgba(0,0,0,0.75)]">
-            <div class="w-full h-full rounded-full overflow-hidden bg-[#1c1b19]">
+          <div class="relative w-80 h-80 rounded-full p-1.5 bg-gradient-to-br from-[#6e7b8a] via-[#3a4654] to-[#1f242b] shadow-[0_20px_48px_rgba(31,36,43,0.16)]">
+            <div class="w-full h-full rounded-full overflow-hidden bg-[#d8dfe6]">
               <img
                 src="./My%20Photo.jpg"
                 alt="Mirza Sultan Moinuddin"
@@ -148,24 +149,24 @@
       <!-- KPI Strip -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
         <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~$30M</div>
-          <div class="text-sm font-medium text-[#f5f2eb] mt-1">Enterprise Portfolio Governed</div>
-          <div class="text-xs text-[#b5aea4] mt-0.5">Discover Financial Services</div>
+          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~$30M</div>
+          <div class="text-sm font-semibold text-[#1f242b] mt-1">Enterprise Portfolio Governed</div>
+          <div class="text-xs text-[#525c68] mt-0.5">Discover Financial Services</div>
         </div>
         <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~90%</div>
-          <div class="text-sm font-medium text-[#f5f2eb] mt-1">On-Time Milestone Delivery</div>
-          <div class="text-xs text-[#b5aea4] mt-0.5">Structured governance &amp; RAID</div>
+          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~90%</div>
+          <div class="text-sm font-semibold text-[#1f242b] mt-1">On-Time Milestone Delivery</div>
+          <div class="text-xs text-[#525c68] mt-0.5">Structured governance &amp; RAID</div>
         </div>
         <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">4 Workstreams</div>
-          <div class="text-sm font-medium text-[#f5f2eb] mt-1">Concurrent Initiatives</div>
-          <div class="text-xs text-[#b5aea4] mt-0.5">AI, Cloud, Data &amp; Compliance</div>
+          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">4 Workstreams</div>
+          <div class="text-sm font-semibold text-[#1f242b] mt-1">Concurrent Initiatives</div>
+          <div class="text-xs text-[#525c68] mt-0.5">AI, Cloud, Data &amp; Compliance</div>
         </div>
         <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#e0c892]">~30%</div>
-          <div class="text-sm font-medium text-[#f5f2eb] mt-1">PMO Reporting Efficiency</div>
-          <div class="text-xs text-[#b5aea4] mt-0.5">Standardized &amp; AI-accelerated</div>
+          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~30%</div>
+          <div class="text-sm font-semibold text-[#1f242b] mt-1">PMO Reporting Efficiency</div>
+          <div class="text-xs text-[#525c68] mt-0.5">Standardized &amp; AI-accelerated</div>
         </div>
       </div>
     </div>
@@ -175,17 +176,17 @@
   <section id="case-studies" class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
       <div>
-        <p class="text-xs uppercase tracking-widest text-[#e0c892] font-semibold">Selected Engagements</p>
-        <h2 class="text-3xl font-bold text-[#f5f2eb] mt-1">Flagship Case Studies</h2>
+        <p class="text-xs uppercase tracking-widest text-[#525c68] font-semibold">Selected Engagements</p>
+        <h2 class="text-3xl font-bold text-[#1f242b] mt-1">Flagship Case Studies</h2>
       </div>
       <div class="flex flex-wrap gap-2" role="tablist" aria-label="Case studies">
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="true" data-tab="discover">
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="true" data-tab="discover">
           Discover ($30M)
         </button>
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="false" data-tab="verizon">
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="false" data-tab="verizon">
           Verizon (nSPOG)
         </button>
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#f5f2eb]/15 text-[#d6d0c7] transition" role="tab" aria-selected="false" data-tab="webcom">
+        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="false" data-tab="webcom">
           Web.com
         </button>
       </div>
@@ -195,11 +196,11 @@
   </section>
 
   <!-- Budget & Governance -->
-  <section id="budget" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
+  <section id="budget" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
     <div class="mb-8">
-      <p class="text-xs uppercase tracking-widest text-[#e0c892] font-semibold">Financial Oversight</p>
-      <h2 class="text-3xl font-bold text-[#f5f2eb] mt-1">Portfolio Budget &amp; Cost Breakdown</h2>
-      <p class="text-sm text-[#b5aea4] mt-2">
+      <p class="text-xs uppercase tracking-widest text-[#525c68] font-semibold">Financial Oversight</p>
+      <h2 class="text-3xl font-bold text-[#1f242b] mt-1">Portfolio Budget &amp; Cost Breakdown</h2>
+      <p class="text-sm text-[#525c68] mt-2">
         Discover Financial Services allocation (~$30M total; percentages rounded). Radiant Digital figures ($2.1M) are illustrative planning allocations.
       </p>
     </div>
@@ -211,8 +212,8 @@
 
       <div class="lg:col-span-7 surface-card rounded-2xl p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h3 class="text-lg font-semibold text-[#f5f2eb]">Workstream Cost Categories</h3>
-          <select id="workstreamSelect" class="bg-[#111111] border border-[#f5f2eb]/20 rounded-lg px-3 py-2 text-sm text-[#f5f2eb]">
+          <h3 class="text-lg font-semibold text-[#1f242b]">Workstream Cost Categories</h3>
+          <select id="workstreamSelect" class="bg-[#eef1f4] border border-[#1f242b]/20 rounded-lg px-3 py-2 text-sm text-[#1f242b]">
             <option value="hybrid">Hybrid Cloud &amp; Mainframe ($11.5M)</option>
             <option value="compliance">Compliance &amp; Risk Automation ($8.5M)</option>
             <option value="data">Cloud Data Fabric &amp; Streaming ($5.5M)</option>
@@ -222,13 +223,13 @@
 
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left">
-            <thead class="text-xs uppercase text-[#b5aea4] border-b border-[#f5f2eb]/10">
+            <thead class="text-xs uppercase text-[#525c68] border-b border-[#1f242b]/12">
               <tr>
                 <th class="py-2.5 pr-4">Cost Category</th>
                 <th class="py-2.5 text-right">Allocation</th>
               </tr>
             </thead>
-            <tbody id="costTableBody" class="divide-y divide-[#f5f2eb]/10 text-[#e5e0d7]"></tbody>
+            <tbody id="costTableBody" class="divide-y divide-[#1f242b]/12 text-[#27303a]"></tbody>
           </table>
         </div>
       </div>
@@ -236,49 +237,49 @@
   </section>
 
   <!-- PMO Stack -->
-  <section id="pmo-stack" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
-    <h2 class="text-3xl font-bold text-[#f5f2eb] mb-6">AI-Enabled PMO &amp; Delivery Stack</h2>
+  <section id="pmo-stack" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
+    <h2 class="text-3xl font-bold text-[#1f242b] mb-6">AI-Enabled PMO &amp; Delivery Stack</h2>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#e0c892]">PMO &amp; Governance</h3>
-        <p class="text-sm text-[#d6d0c7]">Microsoft Project, Jira, Asana, MS Teams, Visio, WBS, RAID logs, change control, executive dashboards.</p>
+        <h3 class="font-semibold text-[#27303a]">PMO &amp; Governance</h3>
+        <p class="text-sm text-[#525c68]">Microsoft Project, Jira, Asana, MS Teams, Visio, WBS, RAID logs, change control, executive dashboards.</p>
       </div>
       <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#e0c892]">Cloud, AI &amp; Data</h3>
-        <p class="text-sm text-[#d6d0c7]">AWS, Azure, GCP, Vertex AI, Azure OpenAI, ChatGPT, GitHub Copilot, Snowflake, Kafka, Power BI, SQL Server, Oracle.</p>
+        <h3 class="font-semibold text-[#27303a]">Cloud, AI &amp; Data</h3>
+        <p class="text-sm text-[#525c68]">AWS, Azure, GCP, Vertex AI, Azure OpenAI, ChatGPT, GitHub Copilot, Snowflake, Kafka, Power BI, SQL Server, Oracle.</p>
       </div>
       <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#e0c892]">Delivery &amp; Compliance</h3>
-        <p class="text-sm text-[#d6d0c7]">Agile, Scrum, Waterfall, Hybrid, SDLC, REST/SOAP APIs, SIT/UAT, release readiness, audit traceability.</p>
+        <h3 class="font-semibold text-[#27303a]">Delivery &amp; Compliance</h3>
+        <p class="text-sm text-[#525c68]">Agile, Scrum, Waterfall, Hybrid, SDLC, REST/SOAP APIs, SIT/UAT, release readiness, audit traceability.</p>
       </div>
     </div>
   </section>
 
   <!-- Credentials & Contact -->
-  <section id="credentials" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#f5f2eb]/10">
+  <section id="credentials" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
       <div class="lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 space-y-4">
-        <h2 class="text-2xl font-bold text-[#f5f2eb]">Certifications &amp; Education</h2>
-        <ul class="space-y-2.5 text-sm text-[#e5e0d7]">
-          <li>&bull; <strong class="text-[#f5f2eb]">PMP</strong> &mdash; Project Management Institute (PMI)</li>
-          <li>&bull; <strong class="text-[#f5f2eb]">PMI-ACP</strong> &mdash; Agile Certified Practitioner (PMI)</li>
-          <li>&bull; <strong class="text-[#f5f2eb]">Microsoft Certified: Azure AI Fundamentals (AI-900)</strong></li>
-          <li>&bull; <strong class="text-[#f5f2eb]">AWS Certified AI Practitioner</strong></li>
-          <li>&bull; <strong class="text-[#f5f2eb]">Google Cloud Certified &mdash; Generative AI Leader</strong></li>
-          <li>&bull; <strong class="text-[#f5f2eb]">Master of Science in IT Project Management</strong> &mdash; Indiana Wesleyan University, USA</li>
+        <h2 class="text-2xl font-bold text-[#1f242b]">Certifications &amp; Education</h2>
+        <ul class="space-y-2.5 text-sm text-[#3a4654]">
+          <li>&bull; <strong class="text-[#1f242b]">PMP</strong> &mdash; Project Management Institute (PMI)</li>
+          <li>&bull; <strong class="text-[#1f242b]">PMI-ACP</strong> &mdash; Agile Certified Practitioner (PMI)</li>
+          <li>&bull; <strong class="text-[#1f242b]">Microsoft Certified: Azure AI Fundamentals (AI-900)</strong></li>
+          <li>&bull; <strong class="text-[#1f242b]">AWS Certified AI Practitioner</strong></li>
+          <li>&bull; <strong class="text-[#1f242b]">Google Cloud Certified &mdash; Generative AI Leader</strong></li>
+          <li>&bull; <strong class="text-[#1f242b]">Master of Science in IT Project Management</strong> &mdash; Indiana Wesleyan University, USA</li>
         </ul>
       </div>
 
       <div id="contact" class="lg:col-span-5 surface-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
         <div class="space-y-2">
-          <h2 class="text-2xl font-bold text-[#f5f2eb]">Direct Contact</h2>
-          <p class="text-sm text-[#d6d0c7]">Open to Senior IT Project Manager, AI Delivery Lead, and PMO leadership roles in Dubai, GCC, and enterprise programs.</p>
+          <h2 class="text-2xl font-bold text-[#1f242b]">Direct Contact</h2>
+          <p class="text-sm text-[#525c68]">Open to Senior IT Project Manager, AI Delivery Lead, and PMO leadership roles in Dubai, GCC, and enterprise programs.</p>
         </div>
         <div class="space-y-3 text-sm">
-          <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="block gold-btn text-center font-semibold py-3 rounded-lg transition">
+          <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="block accent-btn text-center font-semibold py-3 rounded-lg transition">
             Email mirzasultanmoinuddin@hotmail.com
           </a>
-          <a href="./Sultan%20Moinuddin%20Updated%20Resume.pdf" download="Sultan Moinuddin Updated Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#f5f2eb]/20 text-[#f5f2eb] hover:border-[#c8a96a]/60 transition">
+          <a href="./Sultan%20Moinuddin%20Updated%20Resume.pdf" download="Sultan Moinuddin Updated Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#1f242b]/20 bg-[#eef1f4] text-[#1f242b] hover:border-[#3a4654] transition">
             Download Resume (PDF)
           </a>
         </div>
@@ -286,7 +287,7 @@
     </div>
   </section>
 
-  <footer class="border-t border-[#f5f2eb]/10 py-8 text-center text-xs text-[#b5aea4]">
+  <footer class="border-t border-[#1f242b]/12 py-8 text-center text-xs text-[#525c68]">
     &copy; 2026 Mirza Sultan Moinuddin &bull; mirzasultan.com
   </footer>
 
@@ -372,12 +373,12 @@
       const item = CASE_STUDIES[key];
       panel.innerHTML = `
         <div class="space-y-2">
-          <h3 class="text-2xl font-bold text-[#f5f2eb]">${item.title}</h3>
-          <p class="text-sm text-[#e0c892]">${item.meta}</p>
+          <h3 class="text-2xl font-bold text-[#1f242b]">${item.title}</h3>
+          <p class="text-sm text-[#525c68] font-medium">${item.meta}</p>
         </div>
-        <p class="text-[#d6d0c7] leading-relaxed">${item.summary}</p>
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-[#e5e0d7]">
-          ${item.bullets.map((b) => `<li class="bg-[#111111] border border-[#f5f2eb]/10 rounded-xl p-4">${b}</li>`).join("")}
+        <p class="text-[#3a4654] leading-relaxed">${item.summary}</p>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-[#27303a]">
+          ${item.bullets.map((b) => `<li class="bg-[#d8dfe6] border border-[#1f242b]/10 rounded-xl p-4">${b}</li>`).join("")}
         </ul>
       `;
       tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === key)));
@@ -391,7 +392,7 @@
 
     function renderCostTable(key) {
       tbody.innerHTML = COST_BREAKDOWNS[key]
-        .map(([cat, amt]) => `<tr><td class="py-2.5 pr-4">${cat}</td><td class="py-2.5 text-right font-medium text-[#e0c892]">${amt}</td></tr>`)
+        .map(([cat, amt]) => `<tr><td class="py-2.5 pr-4">${cat}</td><td class="py-2.5 text-right font-semibold text-[#27303a]">${amt}</td></tr>`)
         .join("");
     }
 
@@ -410,8 +411,8 @@
         ],
         datasets: [{
           data: [11.5, 8.5, 5.5, 4.5],
-          backgroundColor: ["#c8a96a", "#e5dfd5", "#8c7a5b", "#5c564e"],
-          borderColor: "#1c1b19",
+          backgroundColor: ["#3a4654", "#6e7b8a", "#9aa5b1", "#c5cdd6"],
+          borderColor: "#e3e8ed",
           borderWidth: 3
         }]
       },
@@ -419,7 +420,7 @@
         plugins: {
           legend: {
             position: "bottom",
-            labels: { color: "#d6d0c7", boxWidth: 12, padding: 14 }
+            labels: { color: "#3a4654", boxWidth: 12, padding: 14 }
           }
         }
       }
