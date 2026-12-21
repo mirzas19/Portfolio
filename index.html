@@ -713,20 +713,40 @@ footer {
   background: #0c1726;
 }
 
+/*
 /* RESPONSIVE */
 
 @media(max-width:850px) {
-  .hero-grid, .about-grid { grid-template-columns: 1fr; }
-  .hero-card { max-width: 500px; }
-  .capability-grid { grid-template-columns: repeat(2,1fr); }
-  .framework-grid { grid-template-columns: repeat(2,1fr); }
-  .tech-grid { grid-template-columns: repeat(2,1fr); }
+  .hero-grid, .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    max-width: 500px;
+  }
+
+  .capability-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .framework-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
 }
 
 @media(max-width:650px) {
-  .section { padding: 65px 0; }
 
-  .menu-toggle { display: block; }
+  .section {
+    padding: 65px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
 
   .nav-links {
     display: none;
@@ -742,26 +762,53 @@ footer {
     gap: 18px;
   }
 
-  .nav-links.show { display: flex; }
+  .nav-links.show {
+    display: flex;
+  }
 
-  .hero { padding: 75px 0; }
-  .hero-grid { gap: 40px; }
-  .hero h1 { letter-spacing: -1.5px; }
+  .hero {
+    padding: 75px 0;
+  }
 
-  .highlight-grid { grid-template-columns: repeat(2,1fr); }
-  .highlight:nth-child(2) { border-right: none; }
-  .highlight:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+  .hero-grid {
+    gap: 40px;
+  }
+
+  /* REDUCED NAME SIZE ON MOBILE ONLY */
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.15;
+    letter-spacing: -1px;
+  }
+
+  .highlight-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .highlight:nth-child(2) {
+    border-right: none;
+  }
+
+  .highlight:nth-child(-n+2) {
+    border-bottom: 1px solid var(--border);
+  }
 
   .project-grid,
   .capability-grid,
   .framework-grid,
   .tech-grid,
-  .education-grid { grid-template-columns: 1fr; }
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
 
-  .project-visual { height: 160px; }
+  .project-visual {
+    height: 160px;
+  }
 
-  .contact-info { flex-direction: column; gap: 10px; }
-}
+  .contact-info {
+    flex-direction: column;
+    gap: 10px;
+  }
 </style>
 </head>
 
