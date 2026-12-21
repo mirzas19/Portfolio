@@ -85,31 +85,43 @@ header {
   align-items: center;
 }
 
+/* LOGO */
 .logo {
-  font-family: "Georgia", "Times New Roman", serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 21px;
   font-weight: 700;
   color: #000000;
-  letter-spacing: -.0.3px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
 }
 
-.logo
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  font-size: 12px;
-  font-weight: 650;
+.logo span {
   color: #000000;
 }
 
-.nav-links a:hover { color: var(--blue); }
+/* NAVIGATION */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.nav-links a {
+  padding: 8px 0;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
 
 .nav-contact {
   background: var(--navy);
   color: white !important;
-  padding: 9px 15px;
+  padding: 9px 13px;
   border-radius: 6px;
   font-size: 12px;
 }
@@ -757,7 +769,7 @@ footer {
 
 <header>
   <div class="container navbar">
-    <a class="logo" href="#home">MIRZA <span>SULTAN MOINUDDIN.</span></a>
+    <a class="logo" href="#home">MIRZA <span>SULTAN MOINUDDIN</span></a>
 
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
 
