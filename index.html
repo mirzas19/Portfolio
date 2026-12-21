@@ -1,429 +1,1527 @@
+
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mirza Sultan Moinuddin | Senior IT Project Manager &amp; PMO Leader</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-  <style>
-    :root {
-      --bg-main: #eef1f4;
-      --bg-card: #e3e8ed;
-      --bg-inner: #d8dfe6;
-      --border-subtle: rgba(31, 36, 43, 0.14);
-      --accent: #3a4654;
-      --accent-soft: #5a6776;
-      --accent-dark: #27303a;
-      --text-main: #1f242b;
-      --text-muted: #525c68;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mirza Sultan Moinuddin — Senior IT Project Manager, PMO Leader and Digital Transformation Specialist. Enterprise IT, AI, Cloud and Technology Delivery.">
+<title>Mirza Sultan Moinuddin | IT Project Management Portfolio</title>
 
-    body {
-      background-color: var(--bg-main);
-      color: var(--text-main);
-      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
+<style>
+:root {
+  --navy: #101c2e;
+  --navy2: #172941;
+  --blue: #4779bb;
+  --gold: #c9a76a;
+  --ink: #172334;
+  --muted: #667386;
+  --light: #f5f7fa;
+  --white: #ffffff;
+  --border: #e5e9ef;
+  --radius: 15px;
+  --shadow: 0 12px 35px rgba(16,28,46,.07);
+}
 
-    .hero-mist {
-      background:
-        radial-gradient(circle at 82% 40%, rgba(58, 70, 84, 0.10), transparent 40%),
-        linear-gradient(180deg, #f3f5f7 0%, #e6ebf0 100%);
-    }
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-    .accent-btn {
-      background: linear-gradient(135deg, var(--accent-soft), var(--accent));
-      color: #eef1f4;
-    }
-    .accent-btn:hover {
-      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-    }
+html { scroll-behavior: smooth; }
 
-    .surface-card {
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      box-shadow: 0 8px 24px rgba(31, 36, 43, 0.05);
-    }
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: white;
+  line-height: 1.7;
+}
 
-    .tab-btn[aria-selected="true"] {
-      background: rgba(58, 70, 84, 0.14);
-      border-color: rgba(58, 70, 84, 0.65);
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-  </style>
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; }
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section { padding: 95px 0; }
+
+.section-label {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.section-heading {
+  font-size: clamp(29px, 4vw, 42px);
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+  color: var(--navy);
+  margin-bottom: 18px;
+}
+
+.section-intro {
+  max-width: 700px;
+  color: var(--muted);
+  margin-bottom: 42px;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 850;
+  color: var(--navy);
+  letter-spacing: -.6px;
+}
+
+.logo span { color: var(--blue); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  font-size: 13px;
+  font-weight: 650;
+  color: #536174;
+}
+
+.nav-links a:hover { color: var(--blue); }
+
+.nav-contact {
+  background: var(--navy);
+  color: white !important;
+  padding: 11px 19px;
+  border-radius: 6px;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: var(--navy);
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(71,121,187,.20), transparent 30%),
+    linear-gradient(120deg, #101c2e, #192d46);
+  color: white;
+  padding: 110px 0 100px;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 30px;
+  color: #d4e3f7;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.availability i {
+  width: 8px;
+  height: 8px;
+  background: #73c69b;
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-size: clamp(39px, 5.5vw, 67px);
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span { color: #8eb8ed; }
+
+.hero h2 {
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 500;
+  color: #d2deec;
+  margin-bottom: 24px;
+}
+
+.hero-description {
+  max-width: 650px;
+  color: #b9c7d8;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 750;
+  transition: .2s;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: #7da9df;
+  color: #102039;
+}
+
+.btn-primary:hover { background: #a1c3eb; }
+
+.btn-outline {
+  border-color: rgba(255,255,255,.4);
+  color: white;
+}
+
+.btn-outline:hover { background: rgba(255,255,255,.1); }
+
+.hero-card {
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 17px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+}
+
+.hero-card h3 {
+  color: #9dbfe8;
+  font-size: 12px;
+  letter-spacing: 1.8px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.hero-stat {
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(255,255,255,.13);
+}
+
+.hero-stat:last-child { border-bottom: none; }
+
+.hero-stat strong {
+  display: block;
+  font-size: 31px;
+  color: white;
+  line-height: 1.3;
+}
+
+.hero-stat span {
+  color: #b6c4d4;
+  font-size: 12px;
+}
+
+/* EXPERIENCE HIGHLIGHTS */
+
+.highlights {
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  padding: 30px 0;
+}
+
+.highlight {
+  text-align: center;
+  border-right: 1px solid var(--border);
+  padding: 10px;
+}
+
+.highlight:last-child { border: none; }
+
+.highlight strong {
+  display: block;
+  font-size: 20px;
+  color: var(--navy);
+}
+
+.highlight span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 60px;
+}
+
+.about-copy p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 17px;
+}
+
+.info-card {
+  background: var(--light);
+  padding: 30px;
+  border-radius: var(--radius);
+}
+
+.info-row {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.info-row:last-child { border: none; }
+
+.info-row small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.info-row strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+/* CAPABILITIES */
+
+.capabilities { background: var(--light); }
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.capability {
+  background: white;
+  padding: 27px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: .25s;
+}
+
+.capability:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.capability-icon {
+  font-size: 25px;
+  margin-bottom: 17px;
+}
+
+.capability h3 {
+  color: var(--navy);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.capability p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* PROJECTS */
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  background: white;
+  color: var(--muted);
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 24px;
+}
+
+.project-card {
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  overflow: hidden;
+  background: white;
+  transition: .25s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.project-visual {
+  height: 190px;
+  display: flex;
+  align-items: end;
+  padding: 25px;
+  color: white;
+  background: linear-gradient(135deg,#18395b,#4779bb);
+  position: relative;
+  overflow: hidden;
+}
+
+.project-visual:after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  right: -40px;
+  top: -80px;
+  box-shadow: 0 0 0 30px rgba(255,255,255,.04),
+              0 0 0 60px rgba(255,255,255,.03);
+}
+
+.project-visual.verizon { background: linear-gradient(135deg,#322b35,#8b2937); }
+.project-visual.webcom { background: linear-gradient(135deg,#1b4152,#398c9d); }
+.project-visual.ai { background: linear-gradient(135deg,#24234e,#6b61ae); }
+
+.project-visual span {
+  position: relative;
+  z-index: 2;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.project-content { padding: 25px; }
+
+.project-category {
+  color: var(--blue);
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.project-content h3 {
+  font-size: 21px;
+  color: var(--navy);
+  margin: 9px 0;
+}
+
+.project-content p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 19px;
+}
+
+.project-tags span {
+  background: var(--light);
+  color: #526174;
+  padding: 5px 9px;
+  border-radius: 4px;
+  font-size: 10px;
+}
+
+.project-link {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.project-details {
+  display: none;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
+  margin-top: 15px;
+}
+
+.project-details.open { display: block; }
+
+.project-details h4 {
+  font-size: 12px;
+  margin: 12px 0 5px;
+  color: var(--navy);
+}
+
+.project-details p {
+  margin-bottom: 9px;
+}
+
+.project-details ul {
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* FRAMEWORK */
+
+.framework { background: var(--navy); color: white; }
+
+.framework .section-heading { color: white; }
+.framework .section-intro { color: #b5c3d4; }
+
+.framework-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+
+.framework-step {
+  padding: 25px 18px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 10px;
+}
+
+.framework-step strong {
+  font-size: 12px;
+  color: #8eb8ed;
+  letter-spacing: 1px;
+}
+
+.framework-step h3 {
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.framework-step p {
+  color: #b8c6d6;
+  font-size: 12px;
+}
+
+/* TECHNOLOGY */
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.tech-box {
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.tech-box h3 {
+  color: var(--navy);
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-list span {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 7px 10px;
+  font-size: 11px;
+  color: #4d5c6d;
+}
+
+/* EXPERIENCE */
+
+.experience { background: var(--light); }
+
+.timeline {
+  border-left: 2px solid #cbd8e7;
+  margin-left: 9px;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 38px;
+}
+
+.timeline-item:before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: var(--blue);
+  border: 4px solid white;
+  border-radius: 50%;
+  left: -39px;
+  top: 7px;
+}
+
+.timeline-item h3 {
+  font-size: 18px;
+  color: var(--navy);
+}
+
+.timeline-item .period {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.timeline-item p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 9px;
+  max-width: 750px;
+}
+
+/* EDUCATION */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.education-card {
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.education-card h3 {
+  color: var(--navy);
+  font-size: 16px;
+}
+
+.education-card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.certifications span {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #4b5b6c;
+  font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: linear-gradient(120deg,#101c2e,#1c3553);
+  color: white;
+  text-align: center;
+  padding: 85px 0;
+}
+
+.contact .section-heading { color: white; }
+.contact p { color: #c1cedd; margin-bottom: 25px; }
+
+.contact-info {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  color: #d1dce9;
+  font-size: 13px;
+}
+
+footer {
+  padding: 23px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+  background: #0c1726;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .hero-grid, .about-grid { grid-template-columns: 1fr; }
+  .hero-card { max-width: 500px; }
+  .capability-grid { grid-template-columns: repeat(2,1fr); }
+  .framework-grid { grid-template-columns: repeat(2,1fr); }
+  .tech-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:650px) {
+  .section { padding: 65px 0; }
+
+  .menu-toggle { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 76px;
+    width: 100%;
+    padding: 25px 5%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .nav-links.show { display: flex; }
+
+  .hero { padding: 75px 0; }
+  .hero-grid { gap: 40px; }
+  .hero h1 { letter-spacing: -1.5px; }
+
+  .highlight-grid { grid-template-columns: repeat(2,1fr); }
+  .highlight:nth-child(2) { border-right: none; }
+  .highlight:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+
+  .project-grid,
+  .capability-grid,
+  .framework-grid,
+  .tech-grid,
+  .education-grid { grid-template-columns: 1fr; }
+
+  .project-visual { height: 160px; }
+
+  .contact-info { flex-direction: column; gap: 10px; }
+}
+</style>
 </head>
+
 <body>
-  <!-- Sticky Top Navigation -->
-  <header style="position: sticky; top: 0; z-index: 50; background: rgba(238, 241, 244, 0.94); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(31, 36, 43, 0.12);">
-    <div style="max-width: 1152px; margin: 0 auto; padding: 0 16px; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-      <a href="#overview" style="display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 1;">
-        <img
-          src="./C4E41FF7-1254-495F-9ED3-308453F8EEDD.png"
-          alt="Mirza Sultan Moinuddin"
-          style="width: 38px; height: 38px; border-radius: 9999px; object-fit: cover; object-position: top; border: 2px solid #3a4654; flex-shrink: 0;"
-        />
-        <span style="min-width: 0; line-height: 1.15;">
-          <span style="display: block; font-size: 14px; font-weight: 600; color: #1f242b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Mirza Sultan Moinuddin</span>
-          <span style="display: block; font-size: 11px; color: #525c68; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">mirzasultan.com</span>
-        </span>
-      </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm text-[#3a4654]">
-        <a href="#overview" class="hover:text-[#1f242b] transition">Overview</a>
-        <a href="#case-studies" class="hover:text-[#1f242b] transition">Case Studies</a>
-        <a href="#budget" class="hover:text-[#1f242b] transition">Budget &amp; Governance</a>
-        <a href="#pmo-stack" class="hover:text-[#1f242b] transition">PMO Stack</a>
-        <a href="#credentials" class="hover:text-[#1f242b] transition">Credentials</a>
-      </nav>
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home">MIRZA <span>SULTAN.</span></a>
 
-      <a href="#contact" style="background: #3a4654; color: #eef1f4; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 8px; text-decoration: none; white-space: nowrap; flex-shrink: 0;">
-        Contact Me
-      </a>
-    </div>
-  </header>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
 
-  <!-- Hero Section -->
-  <section id="overview" class="hero-mist border-b border-[#1f242b]/12">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 lg:py-20">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-7 space-y-5">
-          <div class="inline-flex items-start sm:items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-[#3a4654]/10 text-[#27303a] border border-[#3a4654]/25">
-            <span class="w-2 h-2 rounded-full bg-[#3a4654] shrink-0 mt-1 sm:mt-0"></span>
-          </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#capabilities">Expertise</a>
+      <a href="#projects">Projects</a>
+      <a href="#framework">Methodology</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Credentials</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-          <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-[#1f242b]">
-            Mirza Sultan Moinuddin
-          </h1>
+<main>
 
-          <p class="text-lg sm:text-xl font-medium text-[#3a4654]">
-            Senior IT Project Manager | PMO Leader |
-            <span class="text-[#1f242b] font-semibold">AI, Cloud &amp; Enterprise Transformation</span>
-          </p>
+<!-- HERO -->
 
-          <div class="flex flex-wrap gap-x-5 gap-y-1.5 text-sm text-[#525c68]">
-            <span>Dubai, UAE</span>
-            <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="hover:text-[#1f242b] transition">
-              mirzasultanmoinuddin@hotmail.com
-            </a>
-            <a href="tel:+971569117630" class="hover:text-[#1f242b] transition">
-              +971 56 911 7630
-            </a>
-          </div>
+<section class="hero" id="home">
+  <div class="container hero-grid">
 
-          <p class="text-[#3a4654] leading-relaxed max-w-2xl">
-            Senior IT Project Manager and PMO professional with 10+ years of experience delivering enterprise IT projects,
-            software development initiatives, AI and cloud transformation, and technology-driven business solutions across
-            Banking, Financial Services, Telecommunications, and Enterprise domains.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="#case-studies" class="accent-btn font-semibold px-5 py-3 rounded-lg text-sm transition">
-              View Case Studies
-            </a>
-            <a
-              href="./Sultan%20Moinuddin%20Updated%20Resume.pdf"
-              download="Sultan Moinuddin Updated Resume.pdf"
-              class="px-5 py-3 rounded-lg text-sm font-semibold text-[#27303a] border border-[#3a4654]/40 bg-[#e3e8ed] hover:bg-[#d8dfe6] transition"
-            >
-              Download Resume
-            </a>
-          </div>
-        </div>
-
-        <!-- Desktop-only photo -->
-        <div class="hidden lg:flex lg:col-span-5 justify-end">
-          <div class="relative w-80 h-80 rounded-full p-1.5 bg-gradient-to-br from-[#6e7b8a] via-[#3a4654] to-[#1f242b] shadow-[0_20px_48px_rgba(31,36,43,0.16)]">
-            <div class="w-full h-full rounded-full overflow-hidden bg-[#d8dfe6]">
-              <img
-                src="./C4E41FF7-1254-495F-9ED3-308453F8EEDD.png"
-                alt="Mirza Sultan Moinuddin"
-                class="w-full h-full object-cover object-top"
-              />
-            </div>
-          </div>
-        </div>
+    <div>
+      <div class="availability">
+        <i></i> DUBAI, UAE · OPEN TO OPPORTUNITIES
       </div>
 
-      <!-- KPI Strip -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
-        <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~$30M</div>
-          <div class="text-sm font-semibold text-[#1f242b] mt-1">Enterprise Portfolio Governed</div>
-          <div class="text-xs text-[#525c68] mt-0.5">Discover Financial Services</div>
-        </div>
-        <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~90%</div>
-          <div class="text-sm font-semibold text-[#1f242b] mt-1">On-Time Milestone Delivery</div>
-          <div class="text-xs text-[#525c68] mt-0.5">Structured governance &amp; RAID</div>
-        </div>
-        <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">4 Workstreams</div>
-          <div class="text-sm font-semibold text-[#1f242b] mt-1">Concurrent Initiatives</div>
-          <div class="text-xs text-[#525c68] mt-0.5">AI, Cloud, Data &amp; Compliance</div>
-        </div>
-        <div class="surface-card rounded-xl p-5">
-          <div class="text-2xl sm:text-3xl font-bold text-[#27303a]">~30%</div>
-          <div class="text-sm font-semibold text-[#1f242b] mt-1">PMO Reporting Efficiency</div>
-          <div class="text-xs text-[#525c68] mt-0.5">Standardized &amp; AI-accelerated</div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <h1>Mirza Sultan<br><span>Moinuddin</span></h1>
 
-  <!-- Case Studies -->
-  <section id="case-studies" class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-      <div>
-        <p class="text-xs uppercase tracking-widest text-[#525c68] font-semibold">Selected Engagements</p>
-        <h2 class="text-3xl font-bold text-[#1f242b] mt-1">Flagship Case Studies</h2>
-      </div>
-      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Case studies">
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="true" data-tab="discover">
-          Discover ($30M)
-        </button>
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="false" data-tab="verizon">
-          Verizon (nSPOG)
-        </button>
-        <button class="tab-btn px-4 py-2 rounded-lg text-sm border border-[#1f242b]/15 bg-[#e3e8ed] text-[#3a4654] transition" role="tab" aria-selected="false" data-tab="webcom">
-          Web.com
-        </button>
+      <h2>Senior IT Project Manager | PMO Leader | Digital Transformation</h2>
+
+      <p class="hero-description">
+        Driving enterprise technology delivery, digital transformation,
+        AI-enabled initiatives and complex IT programmes through structured
+        governance, stakeholder alignment and disciplined execution.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects →</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
       </div>
     </div>
 
-    <div id="caseStudyPanel" class="surface-card rounded-2xl p-6 sm:p-8 space-y-6"></div>
-  </section>
+    <div class="hero-card">
+      <h3>Professional Snapshot</h3>
 
-  <!-- Budget & Governance -->
-  <section id="budget" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
-    <div class="mb-8">
-      <p class="text-xs uppercase tracking-widest text-[#525c68] font-semibold">Financial Oversight</p>
-      <h2 class="text-3xl font-bold text-[#1f242b] mt-1">Portfolio Budget &amp; Cost Breakdown</h2>
-      <p class="text-sm text-[#525c68] mt-2">
-        Discover Financial Services allocation (~$30M total; percentages rounded). Radiant Digital figures ($2.1M) are illustrative planning allocations.
+      <div class="hero-stat">
+        <strong>10+</strong>
+        <span>Years of professional experience stated in career profile</span>
+      </div>
+
+      <div class="hero-stat">
+        <strong>$30M</strong>
+        <span>Indicative enterprise portfolio value — Discover case studies</span>
+      </div>
+
+      <div class="hero-stat">
+        <strong>20–60+</strong>
+        <span>Cross-functional programme resource scale</span>
+      </div>
+
+      <div class="hero-stat">
+        <strong>IT + AI</strong>
+        <span>Enterprise technology and transformation focus</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<section class="highlights">
+  <div class="container highlight-grid">
+    <div class="highlight">
+      <strong>Banking & Finance</strong>
+      <span>Enterprise Technology</span>
+    </div>
+    <div class="highlight">
+      <strong>Telecommunications</strong>
+      <span>Digital Transformation</span>
+    </div>
+    <div class="highlight">
+      <strong>AI & Cloud</strong>
+      <span>Technology Delivery</span>
+    </div>
+    <div class="highlight">
+      <strong>PMO Governance</strong>
+      <span>Programme Execution</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-copy">
+      <div class="section-label">About Me</div>
+      <h2 class="section-heading">Connecting Business Strategy with Technology Execution</h2>
+
+      <p>
+        I am an IT project management and digital transformation professional
+        with experience across banking, financial services, telecommunications
+        and enterprise technology environments.
+      </p>
+
+      <p>
+        My work focuses on coordinating complex technology initiatives,
+        aligning business and technical stakeholders, managing delivery
+        dependencies, strengthening programme governance and maintaining
+        visibility across scope, schedule, financials, risks and outcomes.
+      </p>
+
+      <p>
+        I have worked across enterprise cloud and application modernisation,
+        infrastructure, compliance, data platforms, digital services and
+        AI-enabled transformation initiatives.
+      </p>
+
+      <p>
+        My professional approach combines structured project management
+        practices with practical understanding of enterprise technology,
+        Agile delivery and executive-level communication.
       </p>
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-      <div class="lg:col-span-5 surface-card rounded-2xl p-6">
-        <canvas id="budgetChart" height="260"></canvas>
+    <div class="info-card">
+      <div class="info-row">
+        <small>Current Location</small>
+        <strong>Dubai, United Arab Emirates</strong>
       </div>
-
-      <div class="lg:col-span-7 surface-card rounded-2xl p-6 space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h3 class="text-lg font-semibold text-[#1f242b]">Workstream Cost Categories</h3>
-          <select id="workstreamSelect" class="bg-[#eef1f4] border border-[#1f242b]/20 rounded-lg px-3 py-2 text-sm text-[#1f242b]">
-            <option value="hybrid">Hybrid Cloud &amp; Mainframe ($11.5M)</option>
-            <option value="compliance">Compliance &amp; Risk Automation ($8.5M)</option>
-            <option value="data">Cloud Data Fabric &amp; Streaming ($5.5M)</option>
-            <option value="genai">GenAI Customer Care Rollout ($4.5M)</option>
-          </select>
-        </div>
-
-        <div class="overflow-x-auto">
-          <table class="w-full text-sm text-left">
-            <thead class="text-xs uppercase text-[#525c68] border-b border-[#1f242b]/12">
-              <tr>
-                <th class="py-2.5 pr-4">Cost Category</th>
-                <th class="py-2.5 text-right">Allocation</th>
-              </tr>
-            </thead>
-            <tbody id="costTableBody" class="divide-y divide-[#1f242b]/12 text-[#27303a]"></tbody>
-          </table>
-        </div>
+      <div class="info-row">
+        <small>Professional Focus</small>
+        <strong>IT Project & Programme Delivery</strong>
+      </div>
+      <div class="info-row">
+        <small>Specialisation</small>
+        <strong>AI, Cloud & Digital Transformation</strong>
+      </div>
+      <div class="info-row">
+        <small>Project Methodologies</small>
+        <strong>Agile, Waterfall & Hybrid</strong>
+      </div>
+      <div class="info-row">
+        <small>Education</small>
+        <strong>Master's in IT Project Management</strong>
+      </div>
+      <div class="info-row">
+        <small>Professional Certifications</small>
+        <strong>PMP | PMI-ACP | AI Certifications</strong>
       </div>
     </div>
-  </section>
 
-  <!-- PMO Stack -->
-  <section id="pmo-stack" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
-    <h2 class="text-3xl font-bold text-[#1f242b] mb-6">AI-Enabled PMO &amp; Delivery Stack</h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#27303a]">PMO &amp; Governance</h3>
-        <p class="text-sm text-[#525c68]">Microsoft Project, Jira, Asana, MS Teams, Visio, WBS, RAID logs, change control, executive dashboards.</p>
-      </div>
-      <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#27303a]">Cloud, AI &amp; Data</h3>
-        <p class="text-sm text-[#525c68]">AWS, Azure, GCP, Vertex AI, Azure OpenAI, ChatGPT, GitHub Copilot, Snowflake, Kafka, Power BI, SQL Server, Oracle.</p>
-      </div>
-      <div class="surface-card rounded-xl p-6 space-y-2">
-        <h3 class="font-semibold text-[#27303a]">Delivery &amp; Compliance</h3>
-        <p class="text-sm text-[#525c68]">Agile, Scrum, Waterfall, Hybrid, SDLC, REST/SOAP APIs, SIT/UAT, release readiness, audit traceability.</p>
-      </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+
+<section class="section capabilities" id="capabilities">
+  <div class="container">
+    <div class="section-label">Core Expertise</div>
+    <h2 class="section-heading">Enterprise Delivery Capabilities</h2>
+    <p class="section-intro">
+      A combination of programme management, business alignment,
+      technology understanding and enterprise delivery governance.
+    </p>
+
+    <div class="capability-grid">
+
+      <article class="capability">
+        <div class="capability-icon">◈</div>
+        <h3>IT Project & Programme Management</h3>
+        <p>End-to-end project coordination, scope, timelines, milestones,
+        dependencies, delivery plans and stakeholder alignment.</p>
+      </article>
+
+      <article class="capability">
+        <div class="capability-icon">▦</div>
+        <h3>PMO & Governance</h3>
+        <p>Portfolio reporting, RAID management, executive dashboards,
+        financial tracking, governance forums and delivery assurance.</p>
+      </article>
+
+      <article class="capability">
+        <div class="capability-icon">☁</div>
+        <h3>Cloud & Infrastructure Transformation</h3>
+        <p>Cloud migration coordination, infrastructure modernisation,
+        enterprise architecture alignment and technical dependencies.</p>
+      </article>
+
+      <article class="capability">
+        <div class="capability-icon">✧</div>
+        <h3>AI & Generative AI Delivery</h3>
+        <p>AI initiative coordination, use-case alignment, governance,
+        responsible adoption and enterprise implementation planning.</p>
+      </article>
+
+      <article class="capability">
+        <div class="capability-icon">▤</div>
+        <h3>Enterprise Applications</h3>
+        <p>Application modernisation, integration, business systems,
+        APIs, customer platforms, UAT and release coordination.</p>
+      </article>
+
+      <article class="capability">
+        <div class="capability-icon">◎</div>
+        <h3>Business & Stakeholder Management</h3>
+        <p>Cross-functional collaboration, requirements alignment,
+        vendor coordination, communication and issue resolution.</p>
+      </article>
+
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Credentials & Contact -->
-  <section id="credentials" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-[#1f242b]/12">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-      <div class="lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 space-y-4">
-        <h2 class="text-2xl font-bold text-[#1f242b]">Certifications &amp; Education</h2>
-        <ul class="space-y-2.5 text-sm text-[#3a4654]">
-          <li>&bull; <strong class="text-[#1f242b]">PMP</strong> &mdash; Project Management Institute (PMI)</li>
-          <li>&bull; <strong class="text-[#1f242b]">PMI-ACP</strong> &mdash; Agile Certified Practitioner (PMI)</li>
-          <li>&bull; <strong class="text-[#1f242b]">Microsoft Certified: Azure AI Fundamentals (AI-900)</strong></li>
-          <li>&bull; <strong class="text-[#1f242b]">AWS Certified AI Practitioner</strong></li>
-          <li>&bull; <strong class="text-[#1f242b]">Google Cloud Certified &mdash; Generative AI Leader</strong></li>
-          <li>&bull; <strong class="text-[#1f242b]">Master of Science in IT Project Management</strong> &mdash; Indiana Wesleyan University, USA</li>
-        </ul>
-      </div>
+<!-- PROJECTS -->
 
-      <div id="contact" class="lg:col-span-5 surface-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
-        <div class="space-y-2">
-          <h2 class="text-2xl font-bold text-[#1f242b]">Direct Contact</h2>
-          <p class="text-sm text-[#525c68]">Open to Senior IT Project Manager, AI Delivery Lead, and PMO leadership roles in Dubai, GCC, and enterprise programs.</p>
-        </div>
-        <div class="space-y-3 text-sm">
-          <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="block accent-btn text-center font-semibold py-3 rounded-lg transition">
-            Email mirzasultanmoinuddin@hotmail.com
-          </a>
-          <a href="./Sultan%20Moinuddin%20Updated%20Resume.pdf" download="Sultan Moinuddin Updated Resume.pdf" class="block text-center font-semibold py-3 rounded-lg border border-[#1f242b]/20 bg-[#eef1f4] text-[#1f242b] hover:border-[#3a4654] transition">
-            Download Resume (PDF)
-          </a>
-        </div>
-      </div>
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-heading">Enterprise Project Portfolio</h2>
+    <p class="section-intro">
+      Selected case studies demonstrating experience across financial
+      services, telecommunications, digital platforms and emerging technology.
+    </p>
+
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="finance">Financial Services</button>
+      <button class="filter-btn" data-filter="telecom">Telecommunications</button>
+      <button class="filter-btn" data-filter="digital">Digital Platforms</button>
+      <button class="filter-btn" data-filter="ai">AI & Cloud</button>
     </div>
-  </section>
 
-  <footer class="border-t border-[#1f242b]/12 py-8 text-center text-xs text-[#525c68]">
-    &copy; 2026 Mirza Sultan Moinuddin &bull; mirzasultan.com
-  </footer>
+    <div class="project-grid">
 
-  <script>
-    const CASE_STUDIES = {
-      discover: {
-        title: "Discover Financial Services — Enterprise Technology Transformation (~$30M)",
-        meta: "Sr. IT Project Manager — Digital Transformation | Jan 2023 – Oct 2026 | Banking & Financial Services",
-        summary: "Coordinated delivery governance across four concurrent workstreams (~$30M total) spanning hybrid cloud modernization, compliance automation, real-time data streaming, and Generative AI customer care with 20–35+ core delivery members and 45–60 cross-functional stakeholders.",
-        bullets: [
-          "Hybrid Cloud & Mainframe ($11.5M, 38.3%): AWS, OpenShift, Kubernetes, microservices, legacy cutover governance.",
-          "Compliance & Risk Automation ($8.5M, 28.3%): NLP document workflows, control evidence, audit traceability.",
-          "Cloud Data Fabric & Streaming ($5.5M, 18.3%): Kafka, Snowflake, AWS S3, Qlik Replicate, Oracle/DB2/SQL Server.",
-          "GenAI Customer Care Rollout ($4.5M, 15.0%): Vertex AI, LLM knowledge retrieval, guardrails, UAT & adoption."
-        ]
-      },
-      verizon: {
-        title: "Verizon — Network Single Pane of Glass (nSPOG) & Telecom Modernization",
-        meta: "Radiant Digital Solutions | 2016 – Aug 2022 | Telecommunications",
-        summary: "Consolidated workflows across 20+ legacy engineering applications supporting 10,000+ network specialists, alongside enterprise task management, intelligent automation/assistant, and data governance workstreams ($1.55M illustrative planning scope).",
-        bullets: [
-          "Unified desktop, web, and mobile workflows with guided navigation and API integrations.",
-          "Managed requirements traceability, dependency trackers, SIT/UAT coordination, and release readiness.",
-          "Program-level industry context includes Digital Edge 50 and CIO 100 recognition (not personal awards)."
-        ]
-      },
-      webcom: {
-        title: "Web.com — Digital Platform & Customer Experience Modernization",
-        meta: "Radiant Digital Solutions | 2016 – Aug 2022 | Digital Services",
-        summary: "Supported legacy billing/platform modernization, SMB self-service portals, and API/QA automation across acquired systems ($550K illustrative planning scope).",
-        bullets: [
-          "Coordinated front-end/back-end dependencies across .NET, Angular, Java Spring Boot, and REST APIs.",
-          "Supported onboarding, domain/hosting self-service workflows, automated regression testing, and CI/CD releases."
-        ]
-      }
-    };
+      <!-- DISCOVER -->
 
-    const COST_BREAKDOWNS = {
-      hybrid: [
-        ["Cloud Infrastructure & AWS Services", "$2,400,000"],
-        ["Application Modernization & Microservices", "$2,500,000"],
-        ["Red Hat OpenShift & Container Platform", "$1,600,000"],
-        ["Systems Integrator & Technology Vendors", "$1,800,000"],
-        ["Migration, Integration & Testing", "$1,200,000"],
-        ["Project Management & Architecture", "$1,000,000"],
-        ["Security, Deployment & Operational Readiness", "$1,000,000"]
-      ],
-      compliance: [
-        ["Compliance Workflow Development", "$1,800,000"],
-        ["Risk Automation & Control Systems", "$1,500,000"],
-        ["NLP & Document Processing Solutions", "$1,200,000"],
-        ["External Compliance Consultants & Vendors", "$1,200,000"],
-        ["Regulatory Data Integration", "$1,000,000"],
-        ["Testing, Validation & Audit Tooling", "$900,000"],
-        ["Project Management & Governance", "$500,000"],
-        ["Security & Deployment", "$400,000"]
-      ],
-      data: [
-        ["Apache Kafka Streaming Infrastructure", "$1,100,000"],
-        ["Snowflake Data Platform", "$1,000,000"],
-        ["Data Engineering & Pipeline Development", "$900,000"],
-        ["Qlik Replicate & Data Integration", "$850,000"],
-        ["AWS S3 Cloud Storage", "$650,000"],
-        ["Data Security, Tokenization & Governance", "$500,000"],
-        ["Project Management, Testing & Deployment", "$500,000"]
-      ],
-      genai: [
-        ["AI Application & Integration Development", "$1,000,000"],
-        ["Google Cloud Vertex AI Infrastructure", "$900,000"],
-        ["LLM, Knowledge Retrieval & Summarization", "$750,000"],
-        ["Data Preparation & Knowledge Integration", "$600,000"],
-        ["AI Governance, Security & Guardrails", "$500,000"],
-        ["Testing, UAT & Business Validation", "$350,000"],
-        ["Project Management & Change Management", "$250,000"],
-        ["Deployment & Operational Readiness", "$150,000"]
-      ]
-    };
-
-    const panel = document.getElementById("caseStudyPanel");
-    const tabs = document.querySelectorAll(".tab-btn");
-
-    function renderCaseStudy(key) {
-      const item = CASE_STUDIES[key];
-      panel.innerHTML = `
-        <div class="space-y-2">
-          <h3 class="text-2xl font-bold text-[#1f242b]">${item.title}</h3>
-          <p class="text-sm text-[#525c68] font-medium">${item.meta}</p>
+      <article class="project-card" data-category="finance">
+        <div class="project-visual">
+          <span>DISCOVER FINANCIAL SERVICES</span>
         </div>
-        <p class="text-[#3a4654] leading-relaxed">${item.summary}</p>
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-[#27303a]">
-          ${item.bullets.map((b) => `<li class="bg-[#d8dfe6] border border-[#1f242b]/10 rounded-xl p-4">${b}</li>`).join("")}
-        </ul>
-      `;
-      tabs.forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === key)));
-    }
 
-    tabs.forEach((tab) => tab.addEventListener("click", () => renderCaseStudy(tab.dataset.tab)));
-    renderCaseStudy("discover");
+        <div class="project-content">
+          <div class="project-category">Banking & Financial Services</div>
+          <h3>Enterprise Technology Transformation</h3>
+          <p>
+            Coordination of enterprise technology initiatives spanning
+            hybrid cloud, compliance, risk, data platforms and GenAI-enabled
+            customer care.
+          </p>
 
-    const select = document.getElementById("workstreamSelect");
-    const tbody = document.getElementById("costTableBody");
+          <div class="project-tags">
+            <span>Cloud</span>
+            <span>Compliance</span>
+            <span>Data Platforms</span>
+            <span>AI</span>
+            <span>PMO</span>
+          </div>
 
-    function renderCostTable(key) {
-      tbody.innerHTML = COST_BREAKDOWNS[key]
-        .map(([cat, amt]) => `<tr><td class="py-2.5 pr-4">${cat}</td><td class="py-2.5 text-right font-semibold text-[#27303a]">${amt}</td></tr>`)
-        .join("");
-    }
+          <button class="project-link" onclick="toggleDetails(this)">
+            VIEW CASE STUDY ↓
+          </button>
 
-    select.addEventListener("change", (e) => renderCostTable(e.target.value));
-    renderCostTable("hybrid");
+          <div class="project-details">
+            <h4>Portfolio Overview</h4>
+            <p>
+              Indicative portfolio value: approximately $30 million,
+              across four enterprise workstreams.
+            </p>
 
-    const ctx = document.getElementById("budgetChart");
-    new Chart(ctx, {
-      type: "doughnut",
-      data: {
-        labels: [
-          "Hybrid Cloud ($11.5M)",
-          "Compliance & Risk ($8.5M)",
-          "Cloud Data Fabric ($5.5M)",
-          "GenAI Customer Care ($4.5M)"
-        ],
-        datasets: [{
-          data: [11.5, 8.5, 5.5, 4.5],
-          backgroundColor: ["#3a4654", "#6e7b8a", "#9aa5b1", "#c5cdd6"],
-          borderColor: "#e3e8ed",
-          borderWidth: 3
-        }]
-      },
-      options: {
-        plugins: {
-          legend: {
-            position: "bottom",
-            labels: { color: "#3a4654", boxWidth: 12, padding: 14 }
-          }
-        }
-      }
+            <h4>Workstreams</h4>
+            <ul>
+              <li>Hybrid Cloud & Mainframe Modernisation — $11.5M</li>
+              <li>Compliance & Risk Transformation — $8.5M</li>
+              <li>Cloud Data Fabric — $5.5M</li>
+              <li>GenAI Customer Care — $4.5M</li>
+            </ul>
+
+            <h4>Delivery Responsibilities</h4>
+            <ul>
+              <li>Programme governance and milestone tracking.</li>
+              <li>Coordination across technical and business teams.</li>
+              <li>Risk, issue and dependency management.</li>
+              <li>Executive reporting and delivery visibility.</li>
+              <li>Cross-workstream planning and stakeholder alignment.</li>
+            </ul>
+
+            <h4>Technology Environment</h4>
+            <p>Azure, AWS, GCP, enterprise platforms and AI-enabled tools.</p>
+
+            <h4>Portfolio Scale</h4>
+            <p>Indicative coordination across 45–60 programme resources.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- VERIZON -->
+
+      <article class="project-card" data-category="telecom">
+        <div class="project-visual verizon">
+          <span>VERIZON</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-category">Telecommunications</div>
+          <h3>Network Single Pane of Glass (nSPOG)</h3>
+          <p>
+            Enterprise transformation initiative consolidating
+            more than 20 legacy network engineering applications
+            into a unified working environment.
+          </p>
+
+          <div class="project-tags">
+            <span>Application Modernisation</span>
+            <span>Enterprise Integration</span>
+            <span>Agile</span>
+            <span>UAT</span>
+          </div>
+
+          <button class="project-link" onclick="toggleDetails(this)">
+            VIEW CASE STUDY ↓
+          </button>
+
+          <div class="project-details">
+            <h4>Business Challenge</h4>
+            <p>
+              Fragmented legacy applications created operational complexity
+              for Verizon Network Systems Engineering specialists.
+            </p>
+
+            <h4>Transformation Scope</h4>
+            <ul>
+              <li>Consolidation of 20+ legacy applications.</li>
+              <li>Unified cross-platform engineering experience.</li>
+              <li>Support for more than 10,000 specialists.</li>
+              <li>Coordination of requirements, testing and delivery.</li>
+            </ul>
+
+            <h4>Delivery Focus</h4>
+            <ul>
+              <li>Business requirements and stakeholder coordination.</li>
+              <li>Agile delivery tracking.</li>
+              <li>Cross-functional dependency management.</li>
+              <li>UAT and release coordination.</li>
+            </ul>
+
+            <h4>Role</h4>
+            <p>IT Project Coordinator — Radiant Digital Solutions.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEB.COM -->
+
+      <article class="project-card" data-category="digital">
+        <div class="project-visual webcom">
+          <span>WEB.COM</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-category">Digital Services</div>
+          <h3>Enterprise Digital Platform Initiatives</h3>
+          <p>
+            Digital service and platform initiatives involving customer-facing
+            experiences, application coordination and enterprise delivery.
+          </p>
+
+          <div class="project-tags">
+            <span>Digital Platforms</span>
+            <span>Business Analysis</span>
+            <span>SDLC</span>
+            <span>QA</span>
+          </div>
+
+          <button class="project-link" onclick="toggleDetails(this)">
+            VIEW CASE STUDY ↓
+          </button>
+
+          <div class="project-details">
+            <h4>Project Context</h4>
+            <p>
+              Enterprise digital service initiatives involving coordination
+              between business stakeholders and technical delivery teams.
+            </p>
+
+            <h4>Delivery Areas</h4>
+            <ul>
+              <li>Business requirements and functional documentation.</li>
+              <li>Application development lifecycle coordination.</li>
+              <li>Testing and UAT support.</li>
+              <li>Stakeholder communication.</li>
+              <li>Release and implementation coordination.</li>
+            </ul>
+
+            <h4>Role</h4>
+            <p>IT Project Coordinator — Radiant Digital Solutions.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- AI CLOUD -->
+
+      <article class="project-card" data-category="ai">
+        <div class="project-visual ai">
+          <span>AI & CLOUD TRANSFORMATION</span>
+        </div>
+
+        <div class="project-content">
+          <div class="project-category">Enterprise Technology</div>
+          <h3>AI-Enabled & Cloud Delivery Initiatives</h3>
+          <p>
+            Technology delivery initiatives involving enterprise cloud
+            environments, AI-enabled workflows, reporting and productivity
+            improvements.
+          </p>
+
+          <div class="project-tags">
+            <span>Generative AI</span>
+            <span>Cloud</span>
+            <span>Governance</span>
+            <span>Automation</span>
+          </div>
+
+          <button class="project-link" onclick="toggleDetails(this)">
+            VIEW CASE STUDY ↓
+          </button>
+
+          <div class="project-details">
+            <h4>Focus Areas</h4>
+            <ul>
+              <li>Enterprise AI initiative coordination.</li>
+              <li>Cloud delivery and migration planning.</li>
+              <li>Business and technical stakeholder alignment.</li>
+              <li>AI governance and risk considerations.</li>
+              <li>Workflow and reporting efficiency initiatives.</li>
+            </ul>
+
+            <h4>Technology Exposure</h4>
+            <p>
+              Microsoft Azure, AWS, GCP, ChatGPT, Azure OpenAI
+              and GitHub Copilot.
+            </p>
+
+            <h4>Management Focus</h4>
+            <p>
+              Delivery planning, programme visibility, dependency tracking,
+              stakeholder coordination and implementation governance.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FRAMEWORK -->
+
+<section class="section framework" id="framework">
+  <div class="container">
+
+    <div class="section-label">Delivery Approach</div>
+    <h2 class="section-heading">My Project Delivery Framework</h2>
+    <p class="section-intro">
+      A structured approach to managing enterprise technology initiatives
+      from strategic alignment through implementation and transition.
+    </p>
+
+    <div class="framework-grid">
+
+      <div class="framework-step">
+        <strong>01 / INITIATE</strong>
+        <h3>Strategy & Alignment</h3>
+        <p>Business objectives, project charter, stakeholder mapping,
+        scope definition and success criteria.</p>
+      </div>
+
+      <div class="framework-step">
+        <strong>02 / PLAN</strong>
+        <h3>Planning & Governance</h3>
+        <p>Roadmaps, resources, budgets, milestones, dependencies,
+        risk planning and governance structure.</p>
+      </div>
+
+      <div class="framework-step">
+        <strong>03 / EXECUTE</strong>
+        <h3>Delivery Management</h3>
+        <p>Agile and hybrid execution, progress tracking, issue resolution,
+        vendor coordination and stakeholder communication.</p>
+      </div>
+
+      <div class="framework-step">
+        <strong>04 / DELIVER</strong>
+        <h3>Transition & Outcomes</h3>
+        <p>Testing, acceptance, implementation, transition planning,
+        closure and lessons learned.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+
+<section class="section" id="technology">
+  <div class="container">
+
+    <div class="section-label">Technology Exposure</div>
+    <h2 class="section-heading">Enterprise Technology Landscape</h2>
+    <p class="section-intro">
+      Technology environments encountered through enterprise delivery
+      coordination, project management and professional development.
+    </p>
+
+    <div class="tech-grid">
+
+      <div class="tech-box">
+        <h3>Cloud & Infrastructure</h3>
+        <div class="tech-list">
+          <span>Microsoft Azure</span>
+          <span>AWS</span>
+          <span>Google Cloud</span>
+          <span>Hybrid Cloud</span>
+          <span>Infrastructure Modernisation</span>
+          <span>SaaS / PaaS / IaaS</span>
+        </div>
+      </div>
+
+      <div class="tech-box">
+        <h3>AI & Automation</h3>
+        <div class="tech-list">
+          <span>Generative AI</span>
+          <span>ChatGPT</span>
+          <span>Azure OpenAI</span>
+          <span>GitHub Copilot</span>
+          <span>AI Governance</span>
+          <span>Workflow Automation</span>
+        </div>
+      </div>
+
+      <div class="tech-box">
+        <h3>Enterprise Applications</h3>
+        <div class="tech-list">
+          <span>Application Modernisation</span>
+          <span>API Integration</span>
+          <span>Enterprise Systems</span>
+          <span>Digital Platforms</span>
+          <span>UAT</span>
+          <span>SDLC</span>
+        </div>
+      </div>
+
+      <div class="tech-box">
+        <h3>Project Management</h3>
+        <div class="tech-list">
+          <span>Jira</span>
+          <span>Agile</span>
+          <span>Waterfall</span>
+          <span>Hybrid</span>
+          <span>RAID</span>
+          <span>PMO Reporting</span>
+        </div>
+      </div>
+
+      <div class="tech-box">
+        <h3>Data & Analytics</h3>
+        <div class="tech-list">
+          <span>Cloud Data Platforms</span>
+          <span>Data Transformation</span>
+          <span>Reporting</span>
+          <span>Dashboards</span>
+          <span>Business Intelligence</span>
+        </div>
+      </div>
+
+      <div class="tech-box">
+        <h3>Delivery & Quality</h3>
+        <div class="tech-list">
+          <span>Requirements Management</span>
+          <span>QA Coordination</span>
+          <span>UAT</span>
+          <span>Release Management</span>
+          <span>Vendor Management</span>
+          <span>Change Management</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="section experience" id="experience">
+  <div class="container">
+    <div class="section-label">Career Journey</div>
+    <h2 class="section-heading">Professional Experience</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>Discover Financial Services</h3>
+        <div class="period">IT Project Management / Enterprise Technology Delivery</div>
+        <p>
+          Enterprise technology initiatives involving financial services,
+          hybrid cloud, compliance, risk, data transformation and
+          AI-enabled programmes. Focus on delivery coordination,
+          governance, reporting and stakeholder alignment.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Radiant Digital Solutions</h3>
+        <div class="period">IT Project Coordinator | June 2018 – August 2022</div>
+        <p>
+          Supported enterprise telecom and digital service initiatives
+          for clients including Verizon and Web.com. Responsibilities
+          included requirements coordination, project tracking,
+          stakeholder communication, SDLC, UAT and delivery support.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Business Analysis & Early Career</h3>
+        <div class="period">Business Analysis | Earlier Experience</div>
+        <p>
+          Business requirements, BRD/SRS documentation, functional
+          specifications, business and technical coordination,
+          UAT support, user documentation and client onboarding.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="section" id="education">
+  <div class="container">
+
+    <div class="section-label">Education & Credentials</div>
+    <h2 class="section-heading">Academic & Professional Development</h2>
+
+    <div class="education-grid">
+
+      <div class="education-card">
+        <h3>Master's in IT Project Management</h3>
+        <p>Indiana Wesleyan University, United States</p>
+        <p>Completed</p>
+      </div>
+
+      <div class="education-card">
+        <h3>PhD in Information Systems</h3>
+        <p>University of Waikato, New Zealand</p>
+        <p>In progress — online programme</p>
+      </div>
+
+    </div>
+
+    <div class="certifications">
+      <span>Project Management Professional (PMP)</span>
+      <span>PMI Agile Certified Practitioner (PMI-ACP)</span>
+      <span>Microsoft AI-900</span>
+      <span>AWS Certified AI Practitioner</span>
+      <span>Google Cloud Generative AI Leader</span>
+      <span>PMI Generative AI Learning Badges</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-label">Let's Connect</div>
+
+    <h2 class="section-heading">Let's Discuss Your Next Transformation Initiative</h2>
+
+    <p>
+      Open to discussions around Senior Project Manager, IT Delivery Manager,
+      Programme Manager, PMO Leadership and AI Project Management opportunities.
+    </p>
+
+    <div class="hero-actions" style="justify-content:center">
+      <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">
+        Send an Email →
+      </a>
+
+      <a href="https://www.linkedin.com/" target="_blank"
+         rel="noopener noreferrer" class="btn btn-outline">
+        LinkedIn Profile
+      </a>
+    </div>
+
+    <div class="contact-info">
+      <span>Dubai, UAE</span>
+      <span>mirzasultan.com</span>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Mirza Sultan Moinuddin.
+    Professional Portfolio. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("show");
     });
-  </script>
+  });
+
+  // Project case study expansion
+  function toggleDetails(button) {
+    const details = button.nextElementSibling;
+    const isOpen = details.classList.toggle("open");
+
+    button.textContent = isOpen
+      ? "CLOSE CASE STUDY ↑"
+      : "VIEW CASE STUDY ↓";
+  }
+
+  // Project category filters
+  const filterButtons = document.querySelectorAll(".filter-btn");
+  const projectCards = document.querySelectorAll(".project-card");
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      filterButtons.forEach(item => item.classList.remove("active"));
+      button.classList.add("active");
+
+      const filter = button.dataset.filter;
+
+      projectCards.forEach(card => {
+        const matches =
+          filter === "all" || card.dataset.category === filter;
+
+        card.style.display = matches ? "block" : "none";
+      });
+    });
+  });
+
+  // Dynamic footer year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
 </body>
 </html>
