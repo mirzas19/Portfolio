@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -85,7 +86,6 @@ header {
   align-items: center;
 }
 
-/* LOGO */
 .logo {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 21px;
@@ -95,11 +95,8 @@ header {
   white-space: nowrap;
 }
 
-.logo span {
-  color: #000000;
-}
+.logo span { color: #000000; }
 
-/* NAVIGATION */
 .nav-links {
   display: flex;
   align-items: center;
@@ -110,13 +107,9 @@ header {
   white-space: nowrap;
 }
 
-.nav-links a {
-  padding: 8px 0;
-}
+.nav-links a { padding: 8px 0; }
 
-.nav-links a:hover {
-  color: var(--blue);
-}
+.nav-links a:hover { color: var(--blue); }
 
 .nav-contact {
   background: var(--navy);
@@ -153,25 +146,6 @@ header {
   gap: 70px;
 }
 
-.availability {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  padding: 8px 13px;
-  border: 1px solid rgba(255,255,255,.2);
-  border-radius: 30px;
-  color: #d4e3f7;
-  font-size: 12px;
-  margin-bottom: 25px;
-}
-
-.availability i {
-  width: 8px;
-  height: 8px;
-  background: #73c69b;
-  border-radius: 50%;
-}
-
 .hero h1 {
   font-size: clamp(39px, 5.5vw, 67px);
   line-height: 1.08;
@@ -179,7 +153,39 @@ header {
   margin-bottom: 20px;
 }
 
-.hero h1 span { color: #8eb8ed; }
+/* HERO PROFILE PHOTO */
+
+.hero-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.name-first {
+  display: block;
+}
+
+.name-second {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #8eb8ed;
+}
+
+.hero h1 .name-second > span {
+  color: #8eb8ed;
+}
+
+.hero-photo {
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid rgba(255,255,255,.85);
+  flex-shrink: 0;
+  display: block;
+}
 
 .hero h2 {
   font-size: clamp(17px, 2vw, 21px);
@@ -517,9 +523,7 @@ header {
   color: var(--navy);
 }
 
-.project-details p {
-  margin-bottom: 9px;
-}
+.project-details p { margin-bottom: 9px; }
 
 .project-details ul {
   padding-left: 18px;
@@ -713,7 +717,6 @@ footer {
   background: #0c1726;
 }
 
-/*
 /* RESPONSIVE */
 
 @media(max-width:850px) {
@@ -721,18 +724,10 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .hero-card {
-    max-width: 500px;
-  }
+  .hero-card { max-width: 500px; }
 
-  .capability-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .framework-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
+  .capability-grid,
+  .framework-grid,
   .tech-grid {
     grid-template-columns: repeat(2,1fr);
   }
@@ -740,13 +735,9 @@ footer {
 
 @media(max-width:650px) {
 
-  .section {
-    padding: 65px 0;
-  }
+  .section { padding: 65px 0; }
 
-  .menu-toggle {
-    display: block;
-  }
+  .menu-toggle { display: block; }
 
   .nav-links {
     display: none;
@@ -762,32 +753,34 @@ footer {
     gap: 18px;
   }
 
-  .nav-links.show {
-    display: flex;
-  }
+  .nav-links.show { display: flex; }
 
-  .hero {
-    padding: 75px 0;
-  }
+  .hero { padding: 75px 0; }
 
-  .hero-grid {
-    gap: 40px;
-  }
+  .hero-grid { gap: 40px; }
 
-  /* REDUCED NAME SIZE ON MOBILE ONLY */
   .hero h1 {
     font-size: 36px;
     line-height: 1.15;
     letter-spacing: -1px;
   }
 
+  /* MOBILE PROFILE PHOTO */
+
+  .name-second {
+    gap: 10px;
+  }
+
+  .hero-photo {
+    width: 68px;
+    height: 68px;
+  }
+
   .highlight-grid {
     grid-template-columns: repeat(2,1fr);
   }
 
-  .highlight:nth-child(2) {
-    border-right: none;
-  }
+  .highlight:nth-child(2) { border-right: none; }
 
   .highlight:nth-child(-n+2) {
     border-bottom: 1px solid var(--border);
@@ -801,14 +794,13 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .project-visual {
-    height: 160px;
-  }
+  .project-visual { height: 160px; }
 
   .contact-info {
     flex-direction: column;
     gap: 10px;
   }
+}
 </style>
 </head>
 
@@ -841,7 +833,15 @@ footer {
 
     <div>
 
-      <h1>Mirza Sultan<br><span>Moinuddin</span></h1>
+      <h1 class="hero-name">
+        <span class="name-first">Mirza Sultan</span>
+        <span class="name-second">
+          <span>Moinuddin</span>
+          <img src="My%20Photo.jpg"
+               alt="Mirza Sultan Moinuddin"
+               class="hero-photo">
+        </span>
+      </h1>
 
       <h2>Senior IT Project Manager | PMO Leader | Digital Transformation</h2>
 
@@ -1453,27 +1453,22 @@ footer {
   </div>
 </section>
 
-
 <!-- EDUCATION & CERTIFICATIONS -->
 
 <section class="section" id="education">
   <div class="container">
 
-    <!-- EDUCATION -->
     <div class="section-label">Academic Background</div>
     <h2 class="section-heading">Education</h2>
 
     <div class="education-grid">
-
       <div class="education-card">
         <h3>Master of Science in IT Project Management</h3>
         <p>Indiana Wesleyan University, United States</p>
         <p>Completed</p>
       </div>
-
     </div>
 
-    <!-- CERTIFICATIONS -->
     <div class="section-label" style="margin-top: 55px;">
       Professional Credentials
     </div>
@@ -1481,24 +1476,13 @@ footer {
     <h2 class="section-heading">Certifications & Professional Development</h2>
 
     <div class="certifications">
-
       <span>Project Management Professional (PMP) – PMI</span>
-
       <span>PMI Agile Certified Practitioner (PMI-ACP)</span>
-
       <span>Microsoft Certified: Azure AI Fundamentals (AI-900)</span>
-
       <span>AWS Certified AI Practitioner</span>
-
       <span>Google Cloud Generative AI Leader</span>
-      
       <span>Oracle Primavera P6</span>
-
- 
     </div>
-
-  </div>
-</section>
 
   </div>
 </section>
@@ -1517,20 +1501,18 @@ footer {
       Programme Manager, PMO Leadership and AI Project Management opportunities.
     </p>
 
-    
+    <div class="hero-actions" style="justify-content:center">
 
-<div class="hero-actions" style="justify-content:center">
+      <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="btn btn-primary">
+        Send an Email →
+      </a>
 
-  <a href="mailto:mirzasultanmoinuddin@hotmail.com" class="btn btn-primary">
-    Send an Email →
-  </a>
+      <a href="https://www.linkedin.com/" target="_blank"
+         rel="noopener noreferrer" class="btn btn-outline">
+        LinkedIn Profile
+      </a>
 
-  <a href="https://www.linkedin.com/" target="_blank"
-     rel="noopener noreferrer" class="btn btn-outline">
-    LinkedIn Profile
-  </a>
-
-</div>
+    </div>
 
     <div class="contact-info">
       <span>Dubai, UAE</span>
@@ -1598,6 +1580,9 @@ footer {
   document.getElementById("year").textContent =
     new Date().getFullYear();
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
